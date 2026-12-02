@@ -1,0 +1,7 @@
+# Le livre source n'est jamais versionné ni distribué avec l'appli.
+*.pdf
+node_modules/
+.DS_Store
+
+# Réglages locaux de l’éditeur
+.claude/

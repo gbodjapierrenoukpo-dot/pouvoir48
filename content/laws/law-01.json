@@ -1,0 +1,470 @@
+{
+  "$schema": "../../schema/law.schema.json",
+  "schemaVersion": 1,
+  "id": "law-01",
+  "number": 1,
+  "title": { "fr": "Ne surpassez jamais le maître", "ru": "Никогда не затмевайте господина", "en": "Never Outshine the Master" },
+  "ethics": {
+    "mode": "direct",
+    "note": {
+      "fr": "Le livre conseille aussi la flatterie discrète et même de petites erreurs volontaires pour solliciter l'aide du chef. Ces tactiques sont étudiées dans les scénarios. Sur le terrain, la pratique passe par des moyens sans risque disciplinaire : demander un vrai conseil, rattacher ses idées aux consignes du chef, lui laisser la lumière.",
+      "ru": "Книга советует также тонкую лесть и даже мелкие намеренные промахи, чтобы попросить помощи у начальника. Эти приёмы разбираются в ситуациях. На практике используются средства без дисциплинарного риска: просить настоящего совета, связывать свои идеи с указаниями командира, оставлять ему первое место."
+    }
+  },
+  "summary": {
+    "core": {
+      "fr": "Tout chef doute, au fond, de son prestige. Lui faire de l'ombre, même par simple talent ou par excès de zèle, réveille son insécurité : il ne l'avouera jamais, mais il cherchera un prétexte pour vous écarter. Le subordonné habile fait l'inverse : il laisse le chef au centre, lui rend ses mérites, et même le fait paraître plus brillant qu'il n'est. C'est ainsi qu'on gagne sa confiance et qu'on monte.",
+      "ru": "Любой начальник в глубине души не уверен в своём авторитете. Затмить его — даже просто талантом или чрезмерным усердием — значит разбудить его неуверенность: он никогда в этом не признается, но найдёт повод от вас избавиться. Умный подчинённый действует наоборот: оставляет начальника в центре, отдаёт ему заслуги и даже помогает ему выглядеть ярче, чем он есть. Так завоёвывают доверие и растут."
+    },
+    "transgressions": [
+      { "fr": "Vouloir impressionner le chef par un éclat qui le dépasse : on croit prouver sa loyauté, on lui fait craindre pour sa place.", "ru": "Пытаться впечатлить начальника блеском, который превосходит его самого: думаешь, что доказываешь верность, а он начинает бояться за своё место." },
+      { "fr": "Corriger ou contredire un supérieur devant témoins, surtout devant ses propres chefs.", "ru": "Поправлять или опровергать начальника при свидетелях, особенно при его собственном руководстве." },
+      { "fr": "Se croire intouchable parce qu'on est le favori : oublier que sa position vient du chef et s'en attribuer le mérite.", "ru": "Считать себя неприкасаемым, раз ты любимчик: забыть, что своим положением обязан начальнику, и приписать всё себе." },
+      { "fr": "Briller sans le vouloir auprès d'un chef très susceptible, sans adapter sa conduite.", "ru": "Невольно блистать рядом с очень обидчивым начальником и не менять своего поведения." }
+    ],
+    "vigilance": [
+      { "fr": "La flatterie trop visible agace le chef et irrite les camarades : elle doit rester discrète.", "ru": "Слишком заметная лесть раздражает и начальника, и товарищей: она должна оставаться незаметной." },
+      { "fr": "Ce n'est pas une faiblesse de cacher ses forces : on garde la maîtrise au lieu de subir les complexes du chef.", "ru": "Скрывать свои сильные стороны — не слабость: так ты сохраняешь контроль, а не зависишь от комплексов начальника." },
+      { "fr": "A contrario, selon le livre : un chef en fin de course n'a plus à être ménagé, mais l'achever ouvertement passe pour de la cruauté. Face à un chef solide, on attend son heure.", "ru": "По книге есть и обратная сторона: начальника на излёте можно уже не щадить, но открыто добивать его — значит прослыть жестоким. Перед сильным начальником нужно выждать своё время." }
+    ]
+  },
+  "apply": {
+    "fr": "Laisse le chef au centre. Attribue-lui les bonnes idées, si possible en public, ou présente ton conseil comme le prolongement du sien. Fais appel à son expérience. Si tu es plus vif ou plus sociable que lui, mets une sourdine en sa présence. Mieux encore : trouve comment faire briller son nom, comme un savant qui dédie sa découverte à son protecteur.",
+    "ru": "Оставляй начальника в центре. Отдавай ему хорошие идеи, по возможности публично, или подавай свой совет как продолжение его мысли. Обращайся к его опыту. Если ты сообразительнее или общительнее его, в его присутствии убавь яркость. А лучше всего — найди способ прославить его имя, как учёный, посвящающий открытие своему покровителю."
+  },
+  "defend": {
+    "fr": "Méfie-toi de ceux qui te poussent à « montrer au chef qui est le meilleur » : ils t'envoient au casse-pipe ou s'amusent à tes dépens. Repère aussi le chef qui t'écarte sous un prétexte après une réussite trop éclatante : ce n'est pas ton travail qu'il sanctionne, c'est l'ombre que tu lui as faite.",
+    "ru": "Остерегайся тех, кто подталкивает тебя «показать начальнику, кто тут лучший»: они отправляют тебя под удар или забавляются за твой счёт. Распознавай и начальника, который после твоего слишком яркого успеха убирает тебя под благовидным предлогом: наказывают не за работу, а за тень, которую ты на него бросил."
+  },
+  "axes": [
+    { "id": "HIE", "label": { "fr": "Mettre le chef en valeur", "ru": "Возвышать начальника" },
+      "low": { "fr": "Tu risques de faire de l'ombre à ton chef.", "ru": "Ты рискуешь затмить своего начальника." },
+      "high": { "fr": "Tu t'effaces au point de disparaître.", "ru": "Ты так стушёвываешься, что тебя не видно." },
+      "target": [60, 88] },
+    { "id": "MAI", "label": { "fr": "Tenir son ego", "ru": "Держать самолюбие в узде" },
+      "low": { "fr": "Le besoin d'être reconnu te pousse à agir trop vite.", "ru": "Жажда признания толкает тебя на поспешные шаги." },
+      "high": { "fr": "Tu contiens tout, même ce qu'il faudrait dire.", "ru": "Ты сдерживаешь всё, даже то, что стоит сказать." },
+      "target": [60, 92] },
+    { "id": "LEC", "label": { "fr": "Sentir l'insécurité d'un supérieur", "ru": "Чувствовать неуверенность начальника" },
+      "low": { "fr": "Tu ne vois pas quand un chef se sent menacé.", "ru": "Ты не замечаешь, когда начальник чувствует угрозу." },
+      "high": { "fr": "Tu vois des menaces partout.", "ru": "Тебе повсюду мерещатся угрозы." },
+      "target": [55, 92] },
+    { "id": "DEF", "label": { "fr": "Repérer qui te pousse à briller contre lui", "ru": "Видеть, кто толкает тебя затмить его" },
+      "low": { "fr": "On peut facilement te monter contre ton chef.", "ru": "Тебя легко настроить против начальника." },
+      "high": { "fr": "Tu soupçonnes chaque conseil.", "ru": "Ты подозреваешь любой совет." },
+      "target": [55, 95] }
+  ],
+  "diagnostic": {
+    "estimatedMin": 6,
+    "items": [
+      {
+        "id": "d01-1", "type": "choice", "context": "superieur",
+        "prompt": { "fr": "Pendant le briefing devant le commandant de compagnie, ton chef de section annonce une distance de marche fausse de 4 km. Tu en es sûr. Que fais-tu ?", "ru": "На инструктаже перед командиром роты твой командир взвода называет длину марша с ошибкой в 4 км. Ты уверен в этом. Что ты сделаешь?" },
+        "options": [
+          { "id": "a", "text": { "fr": "Je le corrige aussitôt, à voix haute : la précision compte.", "ru": "Сразу поправлю его вслух: точность важнее всего." },
+            "weights": { "HIE": -3, "MAI": -1, "LEC": -2 },
+            "feedback": { "fr": "Tu as raison sur le chiffre, mais tu l'as mis en défaut devant son propre chef : c'est exactement ce qu'il ne pardonne pas.", "ru": "Цифру ты назвал верно, но выставил его неправым перед его же начальником — именно этого он не прощает." } },
+          { "id": "b", "text": { "fr": "J'attends la fin et je lui glisse le bon chiffre en privé, pour qu'il rectifie lui-même.", "ru": "Дождусь конца и наедине подскажу ему верную цифру, чтобы он сам поправился." },
+            "weights": { "HIE": 3, "MAI": 2, "LEC": 2 },
+            "feedback": { "fr": "Le chef corrige sa propre erreur et garde la face. Il saura qui l'a aidé.", "ru": "Начальник сам исправляет свою ошибку и сохраняет лицо. А кто ему помог, он запомнит." } },
+          { "id": "c", "text": { "fr": "Je ne dis rien : ce n'est pas mon problème.", "ru": "Промолчу: это меня совсем не касается." },
+            "weights": { "HIE": -1, "MAI": 1, "LEC": -1 },
+            "feedback": { "fr": "Tu évites de le froisser, mais tu le laisses se tromper devant son chef. Le servir, c'est aussi le protéger.", "ru": "Ты не задел его, но позволил ему ошибиться перед начальством. Служить командиру — значит и прикрывать его." } }
+        ]
+      },
+      {
+        "id": "d01-2", "type": "choice", "context": "commandement", "timeLimitSec": 15,
+        "prompt": { "fr": "Le chef de cours félicite ton groupe pour l'exercice que tu as organisé. Ton chef de section est à côté de lui. Tu réponds…", "ru": "Начальник курса хвалит твоё отделение за учение, которое организовал ты. Рядом стоит твой командир взвода. Ты отвечаешь…" },
+        "timeoutWeights": { "MAI": -1, "HIE": -1 },
+        "options": [
+          { "id": "a", "text": { "fr": "« Merci, mon colonel, c'est moi qui ai tout planifié. »", "ru": "«Спасибо, товарищ полковник, всё планировал я»." },
+            "weights": { "HIE": -3, "MAI": -2, "LEC": -1 },
+            "feedback": { "fr": "C'est vrai, mais tu viens d'effacer ton chef devant son supérieur. Il s'en souviendra.", "ru": "Это правда, но ты только что вычеркнул своего командира на глазах у его начальника. Он это запомнит." } },
+          { "id": "b", "text": { "fr": "« Merci, mon colonel. Nous avons appliqué les consignes du lieutenant. »", "ru": "«Спасибо, товарищ полковник. Мы действовали по указаниям лейтенанта»." },
+            "weights": { "HIE": 3, "MAI": 2, "LEC": 2 },
+            "feedback": { "fr": "Ton chef brille devant son chef, grâce à toi. Le colonel, lui, sait déjà qui a fait le travail.", "ru": "Благодаря тебе твой командир блистает перед начальством. А полковник и так знает, кто сделал работу." } },
+          { "id": "c", "text": { "fr": "« Merci, mon colonel. » Et rien de plus.", "ru": "«Спасибо, товарищ полковник». И больше ничего." },
+            "weights": { "HIE": 1, "MAI": 1, "LEC": 0 },
+            "feedback": { "fr": "Correct et sans risque, mais tu laisses passer l'occasion de faire briller ton chef.", "ru": "Корректно и без риска, но ты упустил случай выставить командира в лучшем свете." } }
+        ]
+      },
+      {
+        "id": "d01-3", "type": "branching", "context": "instructeur",
+        "start": "n1",
+        "nodes": {
+          "n1": {
+            "prompt": { "fr": "Un instructeur de tactique, connu pour être susceptible, présente une méthode de franchissement que tu trouves dépassée. Tu connais une variante plus efficace.", "ru": "Преподаватель тактики, известный своей обидчивостью, объясняет способ преодоления препятствия, который тебе кажется устаревшим. Ты знаешь вариант получше." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je lève la main et je présente ma variante à la classe.", "ru": "Подниму руку и изложу свой вариант всей группе." },
+                "weights": { "HIE": -2, "LEC": -1, "MAI": -1 }, "next": "n2a",
+                "feedback": { "fr": "Tu viens de le mettre en concurrence avec un élève, devant tous.", "ru": "Ты только что поставил его в положение соперника курсанта — при всех." } },
+              { "id": "b", "text": { "fr": "Après le cours, je lui demande son avis sur « une variante que j'ai lue ».", "ru": "После занятия спрошу его мнение о «варианте, про который я читал»." },
+                "weights": { "HIE": 2, "LEC": 2, "MAI": 1 }, "next": "n2b",
+                "feedback": { "fr": "Tu fais appel à son expertise, sans témoin. Il reste le maître.", "ru": "Ты обращаешься к его опыту, без свидетелей. Он остаётся мастером." } },
+              { "id": "c", "text": { "fr": "Je ne dis rien, mais j'applique ma variante à l'exercice.", "ru": "Ничего не скажу, но на занятии применю свой вариант." },
+                "weights": { "HIE": -1, "LEC": -1, "MAI": 0 },
+                "feedback": { "fr": "Tu le contredis sans un mot, sur le terrain. Pour un esprit susceptible, c'est une provocation.", "ru": "Ты молча опровергаешь его на практике. Для обидчивого человека это вызов." } }
+            ]
+          },
+          "n2a": {
+            "prompt": { "fr": "L'instructeur se raidit : « Nous en reparlerons. » Quelques camarades sourient.", "ru": "Преподаватель напрягается: «Обсудим позже». Несколько товарищей усмехаются." },
+            "options": [
+              { "id": "a", "text": { "fr": "J'insiste avec des arguments : j'ai raison, autant le prouver.", "ru": "Настаиваю и привожу доводы: я прав, надо это доказать." },
+                "weights": { "MAI": -2, "LEC": -2, "HIE": -1 },
+                "feedback": { "fr": "Chaque argument gagné te coûte un peu plus de sa bienveillance.", "ru": "Каждый выигранный довод стоит тебе ещё части его расположения." } },
+              { "id": "b", "text": { "fr": "« Bien, c'était juste une question. » Je reviens vers lui plus tard, en privé.", "ru": "«Понял, это был просто вопрос». Позже подойду к нему наедине." },
+                "weights": { "MAI": 2, "LEC": 1, "HIE": 1 },
+                "feedback": { "fr": "Tu rattrapes la situation : tu lui rends la place de maître.", "ru": "Ты исправляешь положение: возвращаешь ему место мастера." } }
+            ]
+          },
+          "n2b": {
+            "prompt": { "fr": "Il apprécie. La semaine suivante, il présente ta variante comme « une amélioration à laquelle il réfléchissait ».", "ru": "Ему понравилось. Через неделю он подаёт твой вариант как «улучшение, над которым он сам размышлял»." },
+            "options": [
+              { "id": "a", "text": { "fr": "Très bien : l'idée est passée, peu importe qui la porte.", "ru": "Отлично: идея принята, неважно, чья она." },
+                "weights": { "HIE": 2, "MAI": 2 },
+                "feedback": { "fr": "C'est le sens de la loi : ton idée vit, et tu as un instructeur qui te veut du bien.", "ru": "В этом и суть закона: идея живёт, а преподаватель теперь к тебе расположен." } },
+              { "id": "b", "text": { "fr": "Je fais savoir aux camarades que l'idée vient de moi.", "ru": "Дам товарищам понять, что на самом деле идея моя." },
+                "weights": { "HIE": -2, "MAI": -2 },
+                "feedback": { "fr": "Cela finira par lui revenir. Tu perds l'allié pour un peu de reconnaissance.", "ru": "Рано или поздно это дойдёт до него. Ты теряешь союзника ради капли признания." } },
+              { "id": "c", "text": { "fr": "Je lui demande, devant la classe, de me citer.", "ru": "При всей группе прошу его упомянуть меня." },
+                "weights": { "HIE": -3, "MAI": -1 },
+                "feedback": { "fr": "Tu l'humilies publiquement : la pire version de la transgression.", "ru": "Ты унижаешь его публично — худший вариант нарушения закона." } }
+            ]
+          }
+        }
+      },
+      {
+        "id": "d01-4", "type": "spot", "context": "section",
+        "prompt": { "fr": "Un camarade de section te dit avec un grand sourire : « Tu es bien meilleur que le sergent-chef en topographie. Demain, montre-le-lui devant tout le monde, ce serait drôle. »", "ru": "Товарищ по взводу с широкой улыбкой говорит: «Ты в топографии сильнее старшины. Завтра покажи ему это при всех, будет весело»." },
+        "weightsCorrect": { "DEF": 3, "LEC": 1 },
+        "weightsWrong": { "DEF": -2, "LEC": -1 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Il te pousse à éclipser un supérieur : tu prendrais le risque, lui aurait le spectacle.", "ru": "Он подталкивает тебя затмить начальника: риск — твой, зрелище — его." },
+            "feedback": { "fr": "Exact. Celui qui t'encourage à briller contre le chef ne paie jamais la note.", "ru": "Верно. Тот, кто подбивает тебя блистать против начальника, никогда не платит по счёту." } },
+          { "id": "b", "text": { "fr": "Il veut sincèrement t'aider à te faire remarquer.", "ru": "Он искренне хочет помочь тебе выделиться." },
+            "feedback": { "fr": "Peut-être, mais le résultat serait le même : un sergent-chef humilié qui se souviendra de toi.", "ru": "Возможно, но результат тот же: униженный старшина, который тебя запомнит." } },
+          { "id": "c", "text": { "fr": "Il teste ta loyauté envers la section.", "ru": "Он проверяет твою верность взводу." },
+            "feedback": { "fr": "Rien ne l'indique. Le message réel est : « vas-y, défie le chef ».", "ru": "Ничто на это не указывает. Настоящий смысл: «давай, брось вызов начальнику»." } }
+        ]
+      },
+      {
+        "id": "d01-5", "type": "rank", "context": "superieur",
+        "prompt": { "fr": "Ton chef de section te demande ce que tu penses de son tableau de service du week-end. Deux postes tombent à la même heure. Classe les réponses, de la meilleure à la pire.", "ru": "Командир взвода спрашивает, что ты думаешь о его графике нарядов на выходные. Два поста стоят на одно и то же время. Расставь ответы от лучшего к худшему." },
+        "weights": { "HIE": 3, "LEC": 1 },
+        "idealOrder": ["a", "b", "c", "d"],
+        "options": [
+          { "id": "a", "text": { "fr": "« La répartition est équilibrée. Une question : le poste 2 et le poste 4 sont-ils prévus à la même heure ? »", "ru": "«Распределение ровное. Один вопрос: второй и четвёртый посты стоят в одно время?»" },
+            "feedback": { "fr": "Il découvre lui-même l'erreur et la corrige : il reste l'auteur du tableau.", "ru": "Он сам обнаруживает ошибку и исправляет её — автором графика остаётся он." } },
+          { "id": "b", "text": { "fr": "Lui renvoyer discrètement une version corrigée, sans commentaire.", "ru": "Тихо вернуть ему исправленный вариант без комментариев." },
+            "feedback": { "fr": "Utile et discret, mais il voit que tu as refait son travail.", "ru": "Полезно и незаметно, но он видит, что ты переделал его работу." } },
+          { "id": "c", "text": { "fr": "« Il y a une erreur, je peux vous refaire le tableau. »", "ru": "«Тут ошибка, давайте я переделаю график»." },
+            "feedback": { "fr": "Honnête mais frontal : tu te places au-dessus de lui.", "ru": "Честно, но в лоб: ты ставишь себя выше него." } },
+          { "id": "d", "text": { "fr": "En parler aux camarades pour que quelqu'un d'autre le lui signale.", "ru": "Сказать товарищам, чтобы кто-нибудь другой ему сообщил." },
+            "feedback": { "fr": "L'erreur devient une rumeur sur sa compétence : c'est le pire pour lui.", "ru": "Ошибка превращается в слух о его некомпетентности — для него это хуже всего." } }
+        ]
+      },
+      {
+        "id": "d01-6", "type": "choice", "context": "international",
+        "prompt": { "fr": "Soirée culturelle des élèves étrangers. Le chef de cours fait le discours d'ouverture. Tu es connu comme le meilleur orateur de la promo et on te propose de parler juste après lui.", "ru": "Культурный вечер иностранных курсантов. Начальник курса открывает его речью. Ты известен как лучший оратор курса, и тебе предлагают выступить сразу после него." },
+        "options": [
+          { "id": "a", "text": { "fr": "Je prépare un discours brillant, long et drôle : c'est ma soirée.", "ru": "Подготовлю яркую, длинную и смешную речь: это мой вечер." },
+            "weights": { "HIE": -2, "LEC": -2, "MAI": -1 },
+            "feedback": { "fr": "Le public retiendra ton discours, pas le sien. Lui aussi s'en souviendra.", "ru": "Публика запомнит твою речь, а не его. И он тоже это запомнит." } },
+          { "id": "b", "text": { "fr": "Je fais court et je reprends une idée de son discours pour la développer.", "ru": "Выступлю коротко и подробнее разовью одну из мыслей его речи." },
+            "weights": { "HIE": 3, "LEC": 2, "MAI": 1 },
+            "feedback": { "fr": "Ton talent sert à faire résonner sa parole : il en sort grandi, toi aussi.", "ru": "Твой талант помогает зазвучать его словам: выигрывает он, а вместе с ним и ты." } },
+          { "id": "c", "text": { "fr": "Je refuse de parler pour ne pas lui faire d'ombre.", "ru": "Откажусь выступать, чтобы его не затмить." },
+            "weights": { "HIE": 1, "LEC": 0, "MAI": 1 },
+            "feedback": { "fr": "Prudent, mais tu te prives d'une occasion de le mettre en valeur.", "ru": "Осторожно, но ты упускаешь случай выставить его в выгодном свете." } }
+        ]
+      },
+      {
+        "id": "d01-7", "type": "spot", "context": "promotions",
+        "prompt": { "fr": "Le commandant de ta compagnie est muté dans un mois et il a perdu de son autorité. Un élève d'une autre promo te glisse : « C'est le moment de montrer qui commande vraiment ici. »", "ru": "Командира твоей роты через месяц переводят, и его авторитет ослаб. Курсант с другого курса шепчет: «Самое время показать, кто здесь на самом деле главный»." },
+        "weightsCorrect": { "LEC": 2, "DEF": 2 },
+        "weightsWrong": { "LEC": -2, "DEF": -1 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Il applique l'envers de la loi : un chef sur le départ n'est plus à ménager.", "ru": "Он применяет обратную сторону закона: уходящего начальника можно уже не щадить." },
+            "feedback": { "fr": "Bien vu. Le livre admet ce calcul, mais rappelle qu'achever ouvertement un chef affaibli passe pour de la cruauté. Et le successeur observe.", "ru": "Верно. Книга допускает такой расчёт, но предупреждает: открыто добивать ослабевшего начальника — значит прослыть жестоким. А преемник всё видит." } },
+          { "id": "b", "text": { "fr": "Il te conseille de rester loyal jusqu'au bout.", "ru": "Он советует оставаться верным до конца." },
+            "feedback": { "fr": "C'est l'inverse : il t'invite à profiter de la faiblesse du chef.", "ru": "Наоборот: он предлагает воспользоваться слабостью начальника." } },
+          { "id": "c", "text": { "fr": "Il veut protéger le commandant d'une erreur.", "ru": "Он хочет уберечь командира от ошибки." },
+            "feedback": { "fr": "Rien dans sa phrase ne va dans ce sens.", "ru": "В его словах нет ничего подобного." } }
+        ]
+      }
+    ]
+  },
+  "actions": [
+    { "id": "a01-obs-1", "level": "observe", "durationMin": 8, "targets": [{ "axis": "LEC", "when": "low" }, { "axis": "HIE", "when": "any" }],
+      "title": { "fr": "La carte de l'amour-propre du chef", "ru": "Карта самолюбия начальника" },
+      "context": { "fr": "Pendant une journée ordinaire de cours et de service, avec ton chef de section ou de groupe.", "ru": "В обычный день занятий и службы, рядом с командиром взвода или отделения." },
+      "steps": { "fr": "Observe à quels moments il se sent valorisé et ce à quoi il tient : sa ponctualité, ses méthodes, son humour, son passé. Le soir, note trois signes concrets dans ton carnet.", "ru": "Наблюдай, в какие моменты он чувствует себя значимым и чем дорожит: пунктуальностью, своими методами, юмором, прошлым опытом. Вечером запиши в блокнот три конкретных признака." },
+      "safety": { "fr": "Carnet strictement privé : ni jugement blessant, ni nom complet, et rien à montrer à quiconque.", "ru": "Блокнот строго личный: никаких обидных оценок, полных фамилий и никому не показывать." },
+      "success": { "fr": "Trois signes précis notés, chacun avec la situation où tu l'as vu.", "ru": "Записаны три точных признака, к каждому — ситуация, где ты его заметил." } },
+    { "id": "a01-obs-2", "level": "observe", "durationMin": 10, "targets": [{ "axis": "DEF", "when": "any" }, { "axis": "LEC", "when": "any" }],
+      "title": { "fr": "Qui fait de l'ombre à qui ?", "ru": "Кто кого затмевает?" },
+      "context": { "fr": "Rassemblements, cours, vie de chambrée : partout où un cadre et des élèves se côtoient.", "ru": "Построения, занятия, жизнь в казарме — везде, где пересекаются командиры и курсанты." },
+      "steps": { "fr": "Repère un élève qui, volontairement ou non, éclipse un cadre. Note comment ce cadre réagit ensuite : froideur, ironie, corvée, ou rien.", "ru": "Найди курсанта, который нарочно или невольно затмевает командира. Отметь, как командир реагирует потом: холодностью, иронией, нарядом или никак." },
+      "safety": { "fr": "Tu observes seulement : tu n'en parles à personne et tu ne rapportes rien.", "ru": "Только наблюдай: ни с кем это не обсуждай и никому не докладывай." },
+      "success": { "fr": "Un cas précis décrit, avec la réaction du cadre.", "ru": "Описан один конкретный случай и реакция командира." } },
+    { "id": "a01-obs-3", "level": "observe", "durationMin": 5, "targets": [{ "axis": "MAI", "when": "low" }],
+      "title": { "fr": "Compter les envies de briller", "ru": "Подсчитать желания блеснуть" },
+      "context": { "fr": "Toute une journée, en cours et en service.", "ru": "Весь день, на занятиях и на службе." },
+      "steps": { "fr": "Chaque fois que tu as envie de montrer que tu sais mieux qu'un supérieur, fais une marque discrète. Le soir, compte et note ce qui t'a le plus démangé.", "ru": "Каждый раз, когда тебе хочется показать, что ты знаешь лучше начальника, ставь незаметную отметку. Вечером посчитай и запиши, что задело сильнее всего." },
+      "safety": { "fr": "Ne change rien à ton service pour cet exercice : il s'agit seulement de te regarder agir.", "ru": "Ради упражнения ничего не меняй в службе: задача только понаблюдать за собой." },
+      "success": { "fr": "Un nombre et la situation la plus tentante, notés le soir.", "ru": "Вечером записаны число и самая соблазнительная ситуация." } },
+    { "id": "a01-obs-4", "level": "observe", "durationMin": 8, "targets": [{ "axis": "HIE", "when": "high" }, { "axis": "LEC", "when": "any" }],
+      "title": { "fr": "Compétent sans éblouir", "ru": "Сильный, но не ослепляющий" },
+      "context": { "fr": "Choisis un élève respecté à la fois des cadres et des camarades.", "ru": "Выбери курсанта, которого уважают и командиры, и товарищи." },
+      "steps": { "fr": "Observe comment il montre sa compétence sans faire d'ombre : à qui il rend compte, quand il se tait, comment il présente ses résultats.", "ru": "Понаблюдай, как он показывает свою компетентность, никого не затмевая: кому докладывает, когда молчит, как подаёт результаты." },
+      "safety": { "fr": "Observation discrète uniquement, sans le suivre ni l'interroger sur sa méthode.", "ru": "Только незаметное наблюдение: не ходи за ним и не расспрашивай о методах." },
+      "success": { "fr": "Deux gestes précis que tu pourrais reprendre.", "ru": "Два конкретных приёма, которые ты мог бы перенять." } },
+    { "id": "a01-try-1", "level": "try", "durationMin": 5, "targets": [{ "axis": "HIE", "when": "low" }],
+      "title": { "fr": "Ton idée, dans la ligne du chef", "ru": "Твоя идея — продолжение мысли командира" },
+      "context": { "fr": "Réunion de section, préparation d'un exercice ou d'un service.", "ru": "Совещание взвода, подготовка к занятию или наряду." },
+      "steps": { "fr": "Quand tu proposes une idée, rattache-la à une consigne réelle du chef : « Dans la ligne de ce que vous avez dit lundi, on pourrait… ».", "ru": "Предлагая идею, свяжи её с настоящим указанием командира: «Продолжая то, что вы говорили в понедельник, можно было бы…»." },
+      "safety": { "fr": "Ne prête jamais au chef des propos qu'il n'a pas tenus : rattache seulement à une consigne réelle.", "ru": "Никогда не приписывай командиру слов, которых он не говорил: опирайся только на реальное указание." },
+      "success": { "fr": "L'idée est adoptée et le chef la reprend à son compte.", "ru": "Идея принята, и командир говорит о ней как о своей." } },
+    { "id": "a01-try-2", "level": "try", "durationMin": 5, "targets": [{ "axis": "HIE", "when": "low" }, { "axis": "LEC", "when": "any" }],
+      "title": { "fr": "Faire appel à son expérience", "ru": "Обратиться к его опыту" },
+      "context": { "fr": "Un moment calme hors service, avec un cadre qui a l'expérience du terrain.", "ru": "Спокойная минута вне службы, рядом с командиром, у которого есть полевой опыт." },
+      "steps": { "fr": "Pose-lui une vraie question sur un point où son expérience dépasse la tienne : le tir, la marche de nuit, un stage. Écoute jusqu'au bout, remercie, applique.", "ru": "Задай ему настоящий вопрос о том, в чём его опыт больше твоего: стрельба, ночной марш, стажировка. Выслушай до конца, поблагодари и примени." },
+      "safety": { "fr": "Question sincère, posée hors du service et sans le retarder dans sa tâche.", "ru": "Вопрос искренний, вне службы и без того, чтобы отрывать его от дела." },
+      "success": { "fr": "Il t'a donné un conseil précis, et tu le lui fais savoir quand tu l'appliques.", "ru": "Он дал точный совет, и ты сообщил ему, когда применил его." } },
+    { "id": "a01-try-3", "level": "try", "durationMin": 5, "targets": [{ "axis": "MAI", "when": "low" }],
+      "title": { "fr": "Corriger en privé", "ru": "Поправить наедине" },
+      "context": { "fr": "La prochaine fois qu'un supérieur se trompe devant le groupe.", "ru": "В следующий раз, когда начальник ошибётся при всех." },
+      "steps": { "fr": "Retiens-toi sur le moment. Après, en privé et en une phrase, signale l'erreur sous forme de question.", "ru": "Сдержись в моменте. Потом наедине одной фразой укажи на ошибку в форме вопроса." },
+      "safety": { "fr": "Si l'erreur touche à la sécurité (armes, tir, véhicule, santé), signale-la immédiatement, quelle que soit la forme.", "ru": "Если ошибка касается безопасности (оружие, стрельба, техника, здоровье), сообщи сразу, в любой форме." },
+      "success": { "fr": "Correction transmise sans témoin, et le chef rectifie lui-même.", "ru": "Поправка передана без свидетелей, и начальник сам всё исправил." } },
+    { "id": "a01-try-4", "level": "try", "durationMin": 3, "targets": [{ "axis": "HIE", "when": "high" }, { "axis": "MAI", "when": "any" }],
+      "title": { "fr": "Rendre compte sans fausse modestie", "ru": "Доложить без ложной скромности" },
+      "context": { "fr": "À la fin d'une tâche confiée par un supérieur.", "ru": "По окончании задачи, поставленной начальником." },
+      "steps": { "fr": "Rends compte en une phrase claire : ce qui est fait, le résultat. Pas d'excuse, pas de « ce n'était rien ».", "ru": "Доложи одной ясной фразой: что сделано и каков результат. Без оправданий и без «да это пустяки»." },
+      "safety": { "fr": "Rendre compte n'est pas se vanter : pas de comparaison avec les autres.", "ru": "Доклад — не хвастовство: никаких сравнений с другими." },
+      "success": { "fr": "Compte rendu fait en moins de vingt secondes, et le chef l'a enregistré.", "ru": "Доклад занял меньше двадцати секунд, и начальник его принял." } },
+    { "id": "a01-try-5", "level": "try", "durationMin": 3, "targets": [{ "axis": "DEF", "when": "low" }],
+      "title": { "fr": "Désamorcer le « tu es meilleur que lui »", "ru": "Не поддаться на «ты же лучше него»" },
+      "context": { "fr": "Quand un camarade te compare favorablement à un cadre.", "ru": "Когда товарищ сравнивает тебя с командиром в твою пользу." },
+      "steps": { "fr": "Réponds par une phrase neutre qui rend au cadre ce qui lui revient (« Il a dix ans de terrain de plus que moi ») et change de sujet. Note ensuite ce que voulait ton camarade.", "ru": "Ответь нейтральной фразой, отдающей командиру должное («У него на десять лет больше полевого опыта»), и смени тему. Потом отметь, чего добивался товарищ." },
+      "safety": { "fr": "Ne rapporte pas la conversation au cadre et ne vexe pas ton camarade.", "ru": "Не пересказывай разговор командиру и не обижай товарища." },
+      "success": { "fr": "La comparaison s'arrête là, et tu as identifié l'intention du camarade.", "ru": "Сравнение на этом закончилось, а ты понял намерение товарища." } },
+    { "id": "a01-own-1", "level": "own", "durationMin": 5, "targets": [{ "axis": "HIE", "when": "low" }],
+      "title": { "fr": "Faire briller ton chef devant le sien", "ru": "Возвысить командира перед его начальником" },
+      "context": { "fr": "Une occasion où le chef de cours ou un officier supérieur s'adresse à ton groupe.", "ru": "Случай, когда начальник курса или старший офицер обращается к твоему отделению." },
+      "steps": { "fr": "Attribue publiquement à ton chef direct le mérite réel d'un succès du groupe, en une phrase sobre.", "ru": "Публично, одной сдержанной фразой, отдай своему непосредственному командиру реальную заслугу в успехе отделения." },
+      "safety": { "fr": "Aucun mensonge : un mérite réel ou partagé, sans flatterie appuyée.", "ru": "Никакой лжи: заслуга реальная или общая, без нарочитой лести." },
+      "success": { "fr": "Dit devant témoin, sans exagération, et ton chef l'a entendu.", "ru": "Сказано при свидетелях, без преувеличения, и командир это слышал." } },
+    { "id": "a01-own-2", "level": "own", "durationMin": 3, "targets": [{ "axis": "DEF", "when": "low" }, { "axis": "MAI", "when": "any" }],
+      "title": { "fr": "Refuser le duel avec un supérieur", "ru": "Отказаться от поединка с начальником" },
+      "context": { "fr": "Quand on te pousse à défier un cadre devant les autres.", "ru": "Когда тебя подбивают бросить вызов командиру при других." },
+      "steps": { "fr": "Refuse calmement, en une phrase, devant ceux qui te poussent (« Ce n'est pas mon rôle »), sans ironie, puis passe à autre chose.", "ru": "Спокойно откажись одной фразой при тех, кто подбивает («Это не моя роль»), без иронии, и переходи к другому." },
+      "safety": { "fr": "Pas de leçon de morale aux camarades, aucune humiliation.", "ru": "Не читай товарищам мораль и никого при этом не унижай." },
+      "success": { "fr": "Refus net, et personne n'insiste ensuite.", "ru": "Отказ прозвучал твёрдо, и больше никто не настаивает." } },
+    { "id": "a01-own-3", "level": "own", "durationMin": 15, "targets": [{ "axis": "LEC", "when": "low" }, { "axis": "HIE", "when": "any" }],
+      "title": { "fr": "Le document qu'il présentera", "ru": "Документ, который представит он" },
+      "context": { "fr": "Ton chef doit présenter un tableau, une fiche ou un plan à son supérieur.", "ru": "Твой командир должен представить начальству таблицу, справку или план." },
+      "steps": { "fr": "Propose-lui une mise en forme impeccable de SES instructions. Remets-la-lui à lui seul et laisse-le la présenter sous son nom.", "ru": "Предложи ему безупречно оформленный вариант ЕГО указаний. Передай лично ему и дай представить под его именем." },
+      "safety": { "fr": "Uniquement avec son accord, sans toucher au fond de ses décisions.", "ru": "Только с его согласия и не меняя сути его решений." },
+      "success": { "fr": "Le document est présenté par lui, tel quel ou presque.", "ru": "Документ представлен им самим, почти без изменений." } },
+    { "id": "a01-own-4", "level": "own", "durationMin": 5, "targets": [{ "axis": "HIE", "when": "high" }, { "axis": "MAI", "when": "any" }],
+      "title": { "fr": "Assumer une amélioration, en privé", "ru": "Наедине предложить улучшение от себя" },
+      "context": { "fr": "Tu as une vraie amélioration à proposer et, d'habitude, tu te tais.", "ru": "У тебя есть настоящее предложение, а обычно ты молчишь." },
+      "steps": { "fr": "En privé, propose-la clairement comme venant de toi, mais présentée au service des objectifs du chef : « Pour tenir votre délai, je propose… ».", "ru": "Наедине чётко предложи его от своего имени, но в интересах целей командира: «Чтобы уложиться в ваш срок, предлагаю…»." },
+      "safety": { "fr": "Pas devant témoin, et tu acceptes sa décision quelle qu'elle soit.", "ru": "Не при свидетелях, и любое его решение ты принимаешь." },
+      "success": { "fr": "Proposition formulée jusqu'au bout, et réponse obtenue.", "ru": "Предложение высказано до конца, ответ получен." } }
+  ],
+  "bilan": {
+    "estimatedMin": 6,
+    "items": [
+      {
+        "id": "b01-1", "type": "choice", "context": "commandement",
+        "prompt": { "fr": "Ton groupe gagne le challenge de tir de la compagnie. Le commandant demande : « Qui a entraîné ce groupe ? » Ton chef de section a peu participé.", "ru": "Твоё отделение выигрывает ротное соревнование по стрельбе. Командир роты спрашивает: «Кто готовил это отделение?» Командир взвода почти не участвовал." },
+        "options": [
+          { "id": "a", "text": { "fr": "« Nous avons travaillé selon le programme du lieutenant, mon commandant. »", "ru": "«Мы занимались по программе лейтенанта, товарищ майор»." },
+            "weights": { "HIE": 3, "LEC": 2, "MAI": 1 },
+            "feedback": { "fr": "Vrai dans les grandes lignes et généreux : ton chef te doit quelque chose.", "ru": "В целом правда и великодушно: теперь командир тебе обязан." } },
+          { "id": "b", "text": { "fr": "« Moi, mon commandant. J'ai fait les séances le soir. »", "ru": "«Я, товарищ майор. Проводил занятия по вечерам»." },
+            "weights": { "HIE": -3, "MAI": -2, "LEC": -1 },
+            "feedback": { "fr": "Exact, mais tu viens de montrer au commandant que ton chef n'y était pour rien.", "ru": "Точно, но ты только что показал командиру роты, что взводный тут ни при чём." } },
+          { "id": "c", "text": { "fr": "Je regarde mon chef de section et je le laisse répondre.", "ru": "Смотрю на командира взвода и даю ответить ему." },
+            "weights": { "HIE": 2, "LEC": 1, "MAI": 1 },
+            "feedback": { "fr": "Bonne lecture : tu lui laisses la scène. Il peut aussi te citer, à son avantage.", "ru": "Верное чтение: ты отдаёшь сцену ему. Он может и упомянуть тебя — уже к своей выгоде." } }
+        ]
+      },
+      {
+        "id": "b01-2", "type": "choice", "context": "instructeur", "timeLimitSec": 15,
+        "prompt": { "fr": "En cours de russe militaire, l'enseignante fait une petite faute d'accent sur un mot que tu maîtrises. Elle te regarde. Tu…", "ru": "На занятии по военному переводу преподаватель неверно ставит ударение в слове, которое ты хорошо знаешь. Она смотрит на тебя. Ты…" },
+        "timeoutWeights": { "MAI": -1 },
+        "options": [
+          { "id": "a", "text": { "fr": "Je répète le mot correctement, l'air de rien, dans ma réponse.", "ru": "Просто произношу слово правильно в своём ответе, как ни в чём не бывало." },
+            "weights": { "HIE": 2, "MAI": 2, "LEC": 1 },
+            "feedback": { "fr": "Elle entend la bonne forme sans être corrigée. Personne ne perd la face.", "ru": "Она слышит правильный вариант, а её никто не поправлял. Никто не теряет лица." } },
+          { "id": "b", "text": { "fr": "Je signale gentiment l'erreur à voix haute.", "ru": "Вежливо указываю на ошибку вслух." },
+            "weights": { "HIE": -2, "MAI": -1, "LEC": -1 },
+            "feedback": { "fr": "Même gentiment, c'est une correction publique. Pour un détail, le prix est trop élevé.", "ru": "Даже вежливо — это публичная поправка. За такую мелочь цена слишком высока." } },
+          { "id": "c", "text": { "fr": "Je reprends sa prononciation pour ne pas la contredire.", "ru": "Повторяю за ней неверно, чтобы не противоречить." },
+            "weights": { "HIE": 1, "MAI": 1, "LEC": -1 },
+            "feedback": { "fr": "Trop d'effacement : tu sacrifies l'exactitude sans nécessité.", "ru": "Слишком сильное самоуничижение: ты без нужды жертвуешь точностью." } }
+        ]
+      },
+      {
+        "id": "b01-3", "type": "branching", "context": "superieur",
+        "start": "n1",
+        "nodes": {
+          "n1": {
+            "prompt": { "fr": "Ton chef de section t'a pris en affection. Tu as désormais l'oreille du commandant de compagnie, qui te demande ton avis directement.", "ru": "Командир взвода тебя приблизил. Теперь к тебе прислушивается и командир роты: он спрашивает твоё мнение напрямую." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je réponds franchement au commandant, sans en parler à mon chef.", "ru": "Откровенно отвечаю командиру роты, не говоря взводному." },
+                "weights": { "HIE": -2, "LEC": -2 }, "next": "n2",
+                "feedback": { "fr": "Tu contournes celui qui t'a fait confiance. C'est l'erreur du favori.", "ru": "Ты обходишь того, кто тебе доверился. Это ошибка любимчика." } },
+              { "id": "b", "text": { "fr": "Je réponds, puis je rends compte à mon chef de ce que j'ai dit.", "ru": "Отвечаю, а затем докладываю взводному, что сказал." },
+                "weights": { "HIE": 2, "LEC": 2, "MAI": 1 },
+                "feedback": { "fr": "Tu restes dans la chaîne, et ton chef reste le maître de ta position.", "ru": "Ты остаёшься в цепочке, и твоё положение по-прежнему в руках взводного." } }
+            ]
+          },
+          "n2": {
+            "prompt": { "fr": "Ton chef l'apprend. Il devient froid et te retire une responsabilité.", "ru": "Взводный узнаёт об этом. Он охладевает и снимает с тебя одну обязанность." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je vais lui dire que le commandant m'a sollicité et que je lui en rendrai compte à chaque fois.", "ru": "Иду к нему и говорю, что командир роты сам меня спросил и что впредь я буду каждый раз докладывать." },
+                "weights": { "HIE": 2, "MAI": 2, "LEC": 1 },
+                "feedback": { "fr": "Tu répares en lui rendant la première place. C'est la bonne voie.", "ru": "Ты исправляешь положение, возвращая ему первое место. Верный путь." } },
+              { "id": "b", "text": { "fr": "Je m'en plains au commandant, qui m'apprécie.", "ru": "Жалуюсь командиру роты, который ко мне благоволит." },
+                "weights": { "HIE": -3, "MAI": -2, "LEC": -1 },
+                "feedback": { "fr": "Tu t'appuies sur ta faveur pour écraser ton chef : la faveur ne durera pas.", "ru": "Ты опираешься на благосклонность, чтобы задавить взводного, — но благосклонность не вечна." } }
+            ]
+          }
+        }
+      },
+      {
+        "id": "b01-4", "type": "spot", "context": "rumeurs",
+        "prompt": { "fr": "Après ta bonne note à l'examen de tactique, une rumeur circule : « Il se croit plus fort que le chef de section. » Tu n'as rien dit de tel. Elle vient d'un élève qui visait la même responsabilité que toi.", "ru": "После твоей хорошей оценки по тактике ходит слух: «Он считает себя умнее командира взвода». Ты ничего такого не говорил. Слух идёт от курсанта, который метил на ту же должность, что и ты." },
+        "weightsCorrect": { "DEF": 3, "LEC": 1 },
+        "weightsWrong": { "DEF": -2 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Il utilise la loi contre toi : il te fait passer pour quelqu'un qui éclipse le chef.", "ru": "Он использует закон против тебя: выставляет тебя тем, кто затмевает начальника." },
+            "feedback": { "fr": "Exact. Réponse : redoubler de mises en valeur sincères du chef. Les faits démentiront la rumeur.", "ru": "Верно. Ответ — ещё искреннее выставлять командира в выгодном свете. Факты опровергнут слух." } },
+          { "id": "b", "text": { "fr": "C'est une simple plaisanterie de chambrée.", "ru": "Это обычная безобидная казарменная шутка." },
+            "feedback": { "fr": "Ce genre de « plaisanterie » arrive précisément aux oreilles du chef.", "ru": "Такие «шутки» как раз и доходят до ушей начальника." } },
+          { "id": "c", "text": { "fr": "Il veut te pousser à mieux travailler.", "ru": "Он хочет подтолкнуть тебя лучше учиться." },
+            "feedback": { "fr": "Rien ne l'indique : c'est un rival qui frappe ta relation avec le chef.", "ru": "Ничто на это не указывает: соперник бьёт по твоим отношениям с начальником." } }
+        ]
+      },
+      {
+        "id": "b01-5", "type": "rank", "context": "equipe",
+        "prompt": { "fr": "Ton chef de groupe propose un itinéraire de patrouille moins bon que celui que tu as repéré. Classe tes réactions, de la meilleure à la pire.", "ru": "Командир отделения предлагает маршрут патрулирования хуже того, что присмотрел ты. Расставь свои реакции от лучшей к худшей." },
+        "weights": { "HIE": 3, "MAI": 1 },
+        "idealOrder": ["b", "a", "c"],
+        "options": [
+          { "id": "a", "text": { "fr": "Exécuter son itinéraire sans rien dire.", "ru": "Пройти по его маршруту, ничего не говоря." },
+            "feedback": { "fr": "Loyal, mais il perd une information utile.", "ru": "Лояльно, но он теряет полезные сведения." } },
+          { "id": "b", "text": { "fr": "« Chef, vous connaissez le terrain : est-ce que le sentier nord éviterait le marais ? »", "ru": "«Товарищ сержант, вы знаете местность: северная тропа не обходит ли болото?»" },
+            "feedback": { "fr": "Tu lui offres l'idée sous forme de question à son expertise.", "ru": "Ты преподносишь идею как вопрос к его опыту." } },
+          { "id": "c", "text": { "fr": "Proposer devant le groupe de voter pour le meilleur itinéraire.", "ru": "Предложить отделению проголосовать за лучший маршрут." },
+            "feedback": { "fr": "Tu mets son autorité aux voix : c'est le défier.", "ru": "Ты выносишь его власть на голосование — это вызов." } }
+        ]
+      },
+      {
+        "id": "b01-6", "type": "choice", "context": "international",
+        "prompt": { "fr": "Tu es le seul de ta section à parler couramment le russe, le français et l'anglais. Lors de la visite d'une délégation étrangère, ton chef de section, qui ne parle que le russe, doit présenter la section.", "ru": "Во взводе только ты свободно говоришь по-русски, по-французски и по-английски. На приёме иностранной делегации командир взвода, который знает только русский, должен представить подразделение." },
+        "options": [
+          { "id": "a", "text": { "fr": "Je propose d'interpréter fidèlement ses mots, en restant en retrait.", "ru": "Предлагаю точно переводить его слова, держась в тени." },
+            "weights": { "HIE": 3, "LEC": 2, "MAI": 1 },
+            "feedback": { "fr": "Ton talent devient sa voix : la délégation retient le chef, et le chef te retient.", "ru": "Твой талант становится его голосом: делегация запомнит командира, а командир — тебя." } },
+          { "id": "b", "text": { "fr": "Je présente moi-même la section : ce sera plus fluide.", "ru": "Сам представлю взвод делегации: так будет глаже." },
+            "weights": { "HIE": -3, "LEC": -2, "MAI": -1 },
+            "feedback": { "fr": "Plus fluide, oui. Mais tu prends sa place devant des étrangers.", "ru": "Глаже — да. Но ты занимаешь его место перед иностранцами." } },
+          { "id": "c", "text": { "fr": "J'interprète et j'ajoute mes propres explications pour enrichir.", "ru": "Перевожу и добавляю свои пояснения, чтобы было интереснее." },
+            "weights": { "HIE": -1, "LEC": -1 },
+            "feedback": { "fr": "Chaque ajout montre que tu en sais plus que lui. Fidélité d'abord.", "ru": "Каждое добавление показывает, что ты знаешь больше него. Сначала — точность." } }
+        ]
+      },
+      {
+        "id": "b01-7", "type": "spot", "context": "superieur",
+        "prompt": { "fr": "Le lieutenant te dit : « Excellent travail. Tu es plus doué que moi pour ces tableaux. » Le lendemain, il confie la tâche à un autre élève, moins doué.", "ru": "Лейтенант говорит тебе: «Отличная работа. В таблицах ты сильнее меня». На следующий день он поручает эту задачу другому курсанту, послабее." },
+        "weightsCorrect": { "LEC": 3, "DEF": 1 },
+        "weightsWrong": { "LEC": -2 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Ton éclat l'a mis mal à l'aise : il te remplace par quelqu'un qui ne lui fait pas d'ombre.", "ru": "Твой блеск его задел, и он заменил тебя тем, кто его точно не затмевает." },
+            "feedback": { "fr": "C'est le schéma classique de la loi : le compliment, puis l'écartement sous prétexte.", "ru": "Классическая схема закона: сначала похвала, потом отстранение под предлогом." } },
+          { "id": "b", "text": { "fr": "Il veut donner sa chance à un autre élève.", "ru": "Он хочет дать шанс другому курсанту." },
+            "feedback": { "fr": "Possible en apparence, mais l'enchaînement compliment puis retrait doit t'alerter.", "ru": "Внешне возможно, но связка «похвала — отстранение» должна насторожить." } },
+          { "id": "c", "text": { "fr": "Il te réserve pour une tâche plus importante.", "ru": "Он бережёт тебя для задачи поважнее." },
+            "feedback": { "fr": "Rien ne l'annonce. Lis les actes, pas les compliments.", "ru": "Ничто на это не указывает. Смотри на поступки, а не на комплименты." } }
+        ]
+      }
+    ],
+    "selfAssessment": [
+      { "id": "s1", "axis": "HIE", "prompt": { "fr": "Ces deux jours, j'ai laissé mon chef au centre quand c'était utile.", "ru": "За эти два дня я оставлял командира в центре, когда это было нужно." } },
+      { "id": "s2", "axis": "MAI", "prompt": { "fr": "J'ai su retenir mon envie de montrer que je savais mieux.", "ru": "Я сдерживал желание показать, что знаю лучше." } },
+      { "id": "s3", "axis": "LEC", "prompt": { "fr": "Je repère maintenant ce qui flatte ou inquiète mes supérieurs.", "ru": "Теперь я замечаю, что льстит начальникам, а что их тревожит." } },
+      { "id": "s4", "axis": "DEF", "prompt": { "fr": "Je reconnais ceux qui me poussent à rivaliser avec un supérieur.", "ru": "Я распознаю тех, кто подталкивает меня соперничать с начальником." } }
+    ]
+  },
+  "review": {
+    "items": [
+      {
+        "id": "r01-1", "type": "spot", "context": "section",
+        "prompt": { "fr": "« Le sergent-chef s'est trompé hier, tu devrais le lui dire au rassemblement. » Que te propose-t-on ?", "ru": "«Старшина вчера ошибся, скажи ему об этом на построении». Что тебе предлагают?" },
+        "weightsCorrect": { "DEF": 2 }, "weightsWrong": { "DEF": -1 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "De corriger un supérieur en public, à tes risques.", "ru": "Публично поправить начальника — на свой страх и риск." },
+            "feedback": { "fr": "Oui : en privé, ou pas du tout.", "ru": "Да: наедине — или никак." } },
+          { "id": "b", "text": { "fr": "De rendre service à la section.", "ru": "Оказать полезную услугу взводу." },
+            "feedback": { "fr": "La section n'y gagne rien ; toi, tu y perds.", "ru": "Взвод ничего не выиграет, а ты проиграешь." } },
+          { "id": "c", "text": { "fr": "De prouver ta loyauté.", "ru": "Доказать свою верность." },
+            "feedback": { "fr": "C'est l'inverse d'un geste loyal envers le chef.", "ru": "Это противоположность верности командиру." } }
+        ]
+      },
+      {
+        "id": "r01-2", "type": "choice", "context": "superieur",
+        "prompt": { "fr": "Ton idée a été reprise par le chef sous son nom. Que fais-tu ?", "ru": "Командир выдал твою идею за свою. Что ты сделаешь?" },
+        "options": [
+          { "id": "a", "text": { "fr": "Rien : l'idée vit et le chef me sait gré.", "ru": "Ничего: идея живёт, а командир мне благодарен." }, "weights": { "HIE": 2, "MAI": 2 },
+            "feedback": { "fr": "C'est le cœur de la loi.", "ru": "В этом суть закона." } },
+          { "id": "b", "text": { "fr": "Je rétablis la vérité devant le groupe.", "ru": "Восстанавливаю правду перед отделением." }, "weights": { "HIE": -3, "MAI": -2 },
+            "feedback": { "fr": "Tu gagnes un point d'ego, tu perds un protecteur.", "ru": "Выигрываешь очко для самолюбия, теряешь покровителя." } },
+          { "id": "c", "text": { "fr": "Je le lui fais remarquer en privé, avec humour.", "ru": "Наедине с юмором даю ему это понять." }, "weights": { "HIE": -1, "MAI": 0 },
+            "feedback": { "fr": "Même avec humour, tu lui rappelles qu'il te doit l'idée.", "ru": "Даже с юмором ты напоминаешь, что идея — твоя." } }
+        ]
+      },
+      {
+        "id": "r01-3", "type": "rank", "context": "commandement",
+        "prompt": { "fr": "Classe ces conduites face à un chef susceptible, de la meilleure à la pire.", "ru": "Расставь эти линии поведения с обидчивым начальником от лучшей к худшей." },
+        "weights": { "HIE": 2 },
+        "idealOrder": ["a", "b", "c"],
+        "options": [
+          { "id": "a", "text": { "fr": "Lui demander conseil sur son domaine fort.", "ru": "Просить у него совета в его сильной области." }, "feedback": { "fr": "Il se sent reconnu.", "ru": "Он чувствует признание." } },
+          { "id": "b", "text": { "fr": "Faire bien son travail, sans bruit.", "ru": "Хорошо делать своё дело без шума." }, "feedback": { "fr": "Neutre et sûr.", "ru": "Нейтрально и надёжно." } },
+          { "id": "c", "text": { "fr": "Lui montrer qu'on maîtrise mieux que lui.", "ru": "Показать, что разбираешься лучше него." }, "feedback": { "fr": "La transgression même.", "ru": "Это и есть нарушение закона." } }
+        ]
+      }
+    ]
+  },
+  "dilemma": {
+    "situation": {
+      "fr": "Ton chef de section, très susceptible, donne devant le commandant de compagnie un ordre de tir qui place deux binômes dans un angle dangereux. Le corriger devant son chef l'humiliera, et il te le fera payer.",
+      "ru": "Твой очень обидчивый командир взвода в присутствии командира роты отдаёт распоряжение на стрельбу, при котором две пары оказываются в опасном секторе. Поправить его при начальстве — значит унизить, и он тебе это припомнит."
+    },
+    "question": {
+      "fr": "Ménager l'amour-propre du chef ou protéger la troupe ?",
+      "ru": "Беречь самолюбие командира или защитить людей?"
+    },
+    "guidance": {
+      "fr": "La loi règle la manière, jamais la sécurité. Si tu as quelques secondes, interviens avec la forme la plus respectueuse : « Mon lieutenant, permission de vérifier l'angle du binôme 3 ? » S'il n'y a pas de temps, dis-le à voix haute, sans hésiter. Une humiliation se répare, un accident non. Le livre lui-même dit qu'on ne peut pas passer sa vie à ménager les susceptibilités. Ensuite, en privé, rends-lui la face : « Vous aviez vu le problème avant moi, je me suis permis… ».",
+      "ru": "Закон определяет форму, но не безопасность. Если есть несколько секунд, вмешайся в самой уважительной форме: «Товарищ лейтенант, разрешите уточнить сектор третьей пары?» Если времени нет — скажи вслух, не колеблясь. Унижение можно загладить, несчастный случай — нельзя. Книга и сама признаёт, что нельзя всю жизнь оберегать чужое самолюбие. А потом наедине помоги ему сохранить лицо: «Вы ведь заметили это раньше меня, я лишь позволил себе…»."
+    }
+  },
+  "glossary": [
+    { "fr": "faire de l'ombre, éclipser", "ru": "затмевать", "en": "to outshine" },
+    { "fr": "le maître, le supérieur", "ru": "господин, начальник", "en": "the master" },
+    { "fr": "chef de section", "ru": "командир взвода", "en": "platoon leader" },
+    { "fr": "chef de groupe", "ru": "командир отделения", "en": "squad leader" },
+    { "fr": "rendre compte", "ru": "доложить", "en": "to report" },
+    { "fr": "l'amour-propre", "ru": "самолюбие", "en": "vanity, pride" },
+    { "fr": "la flatterie", "ru": "лесть", "en": "flattery" },
+    { "fr": "susceptible", "ru": "обидчивый", "en": "touchy" },
+    { "fr": "le mérite", "ru": "заслуга", "en": "credit" },
+    { "fr": "en privé", "ru": "наедине", "en": "in private" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "LEC": { "fr": "Lecture de situation", "ru": "Чтение обстановки" },
+  "MAI": { "fr": "Maîtrise de soi", "ru": "Самообладание" },
+  "DIS": { "fr": "Discrétion", "ru": "Сдержанность" },
+  "HIE": { "fr": "Tact hiérarchique", "ru": "Такт с начальством" },
+  "REP": { "fr": "Réputation et image", "ru": "Репутация и образ" },
+  "DEF": { "fr": "Défense contre la manipulation", "ru": "Защита от чужих манипуляций" },
+  "AUD": { "fr": "Audace et initiative", "ru": "Решительность и инициатива" },
+  "STR": { "fr": "Stratégie et timing", "ru": "Стратегия и выбор момента" },
+  "COH": { "fr": "Influence et cohésion", "ru": "Влияние и сплочённость" }
+}

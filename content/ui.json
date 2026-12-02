@@ -1,0 +1,870 @@
+{
+  "nav.language": {
+    "fr": "Langue",
+    "ru": "Язык"
+  },
+  "nav.settings": {
+    "fr": "Réglages",
+    "ru": "Настройки"
+  },
+  "error.generic": {
+    "fr": "Une erreur est survenue. Votre progression est conservée.",
+    "ru": "Произошла ошибка. Ваш прогресс при этом сохранён."
+  },
+  "clock.rollback": {
+    "fr": "L'horloge de l'appareil a reculé. Le temps compté en trop a été retiré et un éventuel déblocage annulé.",
+    "ru": "Часы устройства переведены назад. Лишнее время списано, досрочное открытие закона отменено."
+  },
+  "clock.forward": {
+    "fr": "Saut d'horloge détecté pendant l'utilisation : seul le temps réellement écoulé est compté.",
+    "ru": "Во время работы часы перескочили вперёд: учитывается только реально прошедшее время."
+  },
+  "fmt.hm": {
+    "fr": "{h} h {m} min",
+    "ru": "{h} ч {m} мин"
+  },
+  "fmt.dh": {
+    "fr": "{d} j {h} h",
+    "ru": "{d} дн {h} ч"
+  },
+  "phase.unavailable": {
+    "fr": "Bientôt",
+    "ru": "Скоро"
+  },
+  "phase.locked": {
+    "fr": "Verrouillée",
+    "ru": "Закрыт"
+  },
+  "phase.available": {
+    "fr": "Disponible",
+    "ru": "Доступен"
+  },
+  "phase.diagnostic": {
+    "fr": "Phase 1 · Diagnostic",
+    "ru": "Этап 1 · Диагностика"
+  },
+  "phase.practice": {
+    "fr": "Phase 2-3 · Plan et pratique",
+    "ru": "Этапы 2–3 · План и практика"
+  },
+  "phase.waiting": {
+    "fr": "Bilan fait · en attente",
+    "ru": "Итог подведён · ожидание"
+  },
+  "phase.done": {
+    "fr": "Validée",
+    "ru": "Пройден"
+  },
+  "dash.current": {
+    "fr": "Loi en cours",
+    "ru": "Текущий закон"
+  },
+  "dash.allDone": {
+    "fr": "Toutes les lois disponibles sont validées. Les suivantes arrivent par lots.",
+    "ru": "Все доступные законы пройдены. Следующие появятся партиями."
+  },
+  "dash.remaining": {
+    "fr": "Temps restant : {t}",
+    "ru": "Осталось: {t}"
+  },
+  "dash.journals": {
+    "fr": "Journaux du soir : {n} / {m} dates",
+    "ru": "Вечерние записи: {n} из {m} дней"
+  },
+  "dash.journalReminder": {
+    "fr": "Soir : prends 3 minutes pour ton journal.",
+    "ru": "Вечер: удели 3 минуты дневнику."
+  },
+  "dash.open": {
+    "fr": "Ouvrir la loi",
+    "ru": "Открыть закон"
+  },
+  "dash.streak": {
+    "fr": "jours de suite",
+    "ru": "дней подряд"
+  },
+  "dash.lawsDone": {
+    "fr": "lois validées",
+    "ru": "законов пройдено"
+  },
+  "dash.profile": {
+    "fr": "Profil global",
+    "ru": "Общий профиль"
+  },
+  "dash.profileEmpty": {
+    "fr": "Le radar apparaît après le premier diagnostic.",
+    "ru": "Диаграмма появится после первой диагностики."
+  },
+  "dash.progress": {
+    "fr": "Progression sur les 48 lois",
+    "ru": "Прогресс по 48 законам"
+  },
+  "dash.gridLegend": {
+    "fr": "Or : en cours · vert : validée · cadre doré : disponible · grisé : pas encore rédigée.",
+    "ru": "Золотой — в работе, зелёный — пройден, золотая рамка — доступен, серый — ещё не написан."
+  },
+  "law.number": {
+    "fr": "Loi {n}",
+    "ru": "Закон {n}"
+  },
+  "law.noContent": {
+    "fr": "Cette loi n'est pas encore rédigée.",
+    "ru": "Этот закон ещё не написан."
+  },
+  "law.locked": {
+    "fr": "Verrouillée : termine d'abord la loi précédente (48 h au minimum, bilan validé, deux journaux).",
+    "ru": "Закрыт: сначала заверши предыдущий закон (не меньше 48 ч, итог, две записи в дневнике)."
+  },
+  "law.chooseRhythm": {
+    "fr": "Choisis ton rythme pour cette loi",
+    "ru": "Выбери темп для этого закона"
+  },
+  "law.rhythmNote": {
+    "fr": "Le rythme est fixé au départ et ne peut pas descendre sous 48 h.",
+    "ru": "Темп задаётся в начале и не может быть меньше 48 часов."
+  },
+  "law.start": {
+    "fr": "Commencer : diagnostic (5 à 8 min)",
+    "ru": "Начать: диагностика (5–8 мин)"
+  },
+  "law.continueDiag": {
+    "fr": "Reprendre le diagnostic",
+    "ru": "Продолжить диагностику"
+  },
+  "law.goPractice": {
+    "fr": "Plan et pratique terrain",
+    "ru": "План и практика"
+  },
+  "law.waiting": {
+    "fr": "Bilan enregistré. Il reste avant le déblocage :",
+    "ru": "Итог сохранён. До открытия следующего закона осталось:"
+  },
+  "law.waitTime": {
+    "fr": "attendre encore {t}",
+    "ru": "выждать время: ещё {t}"
+  },
+  "law.waitJournal": {
+    "fr": "tenir le journal à une autre date ({n} / {m})",
+    "ru": "сделать запись в дневнике в другой день ({n} из {m})"
+  },
+  "law.sensitive": {
+    "fr": "Loi sensible : tactique présentée telle quelle, pratique terrain limitée à l'observation et aux terrains légitimes.",
+    "ru": "Чувствительный закон: тактика изложена как есть, практика — только наблюдение и допустимые ситуации."
+  },
+  "law.core": {
+    "fr": "L'idée centrale",
+    "ru": "Главная мысль"
+  },
+  "law.apply": {
+    "fr": "Appliquer",
+    "ru": "Применять"
+  },
+  "law.defend": {
+    "fr": "Se défendre",
+    "ru": "Защищаться"
+  },
+  "law.transgressions": {
+    "fr": "Erreurs typiques (transgressions)",
+    "ru": "Типичные ошибки (нарушения закона)"
+  },
+  "law.vigilance": {
+    "fr": "Points de vigilance",
+    "ru": "На что обратить внимание"
+  },
+  "law.ethics": {
+    "fr": "Note de pratique",
+    "ru": "Замечание о практике"
+  },
+  "law.dilemma": {
+    "fr": "Dilemme d'officier",
+    "ru": "Дилемма офицера"
+  },
+  "law.dilemmaGuidance": {
+    "fr": "Éclairage (après avoir réfléchi)",
+    "ru": "Разбор (сначала подумай сам)"
+  },
+  "law.axes": {
+    "fr": "Axes mesurés",
+    "ru": "Измеряемые качества"
+  },
+  "law.target": {
+    "fr": "zone cible",
+    "ru": "целевая зона"
+  },
+  "law.glossary": {
+    "fr": "Vocabulaire FR · RU · EN",
+    "ru": "Словарь FR · RU · EN"
+  },
+  "rhythm.48": {
+    "fr": "48 h (standard)",
+    "ru": "48 ч (стандарт)"
+  },
+  "rhythm.72": {
+    "fr": "72 h",
+    "ru": "72 ч"
+  },
+  "rhythm.168": {
+    "fr": "7 jours",
+    "ru": "7 дней"
+  },
+  "quiz.diagnostic": {
+    "fr": "Diagnostic",
+    "ru": "Диагностика"
+  },
+  "quiz.bilan": {
+    "fr": "Bilan",
+    "ru": "Итог"
+  },
+  "quiz.step": {
+    "fr": "Situation {i} sur {n}",
+    "ru": "Ситуация {i} из {n}"
+  },
+  "quiz.next": {
+    "fr": "Suivant",
+    "ru": "Дальше"
+  },
+  "quiz.spotAsk": {
+    "fr": "Quelle tactique est utilisée contre toi ?",
+    "ru": "Какой приём против тебя применяют?"
+  },
+  "quiz.spotOk": {
+    "fr": "Bien vu.",
+    "ru": "Верно подмечено."
+  },
+  "quiz.spotKo": {
+    "fr": "Pas tout à fait.",
+    "ru": "Не совсем."
+  },
+  "quiz.timeout": {
+    "fr": "Temps écoulé : l'hésitation compte aussi.",
+    "ru": "Время вышло: колебание тоже считается."
+  },
+  "quiz.rankAsk": {
+    "fr": "Touche les réponses de la meilleure à la pire.",
+    "ru": "Нажимай ответы от лучшего к худшему."
+  },
+  "quiz.rankIdeal": {
+    "fr": "Ordre attendu :",
+    "ru": "Ожидаемый порядок:"
+  },
+  "quiz.validate": {
+    "fr": "Valider le classement",
+    "ru": "Подтвердить порядок"
+  },
+  "quiz.reset": {
+    "fr": "Recommencer le classement",
+    "ru": "Начать заново"
+  },
+  "quiz.selfTitle": {
+    "fr": "Autoévaluation",
+    "ru": "Самооценка"
+  },
+  "quiz.selfHelp": {
+    "fr": "Réponds honnêtement : personne d'autre ne voit ces réponses.",
+    "ru": "Отвечай честно: эти ответы никто, кроме тебя, не увидит."
+  },
+  "quiz.scaleLegend": {
+    "fr": "1 = pas du tout · 5 = tout à fait",
+    "ru": "1 — совсем нет · 5 — полностью"
+  },
+  "quiz.finishBilan": {
+    "fr": "Valider le bilan",
+    "ru": "Подтвердить итог"
+  },
+  "quiz.diagDone": {
+    "fr": "Diagnostic terminé : ton plan de 48 h est prêt.",
+    "ru": "Диагностика завершена: твой план на 48 часов готов."
+  },
+  "quiz.bilanDone": {
+    "fr": "Bilan validé. Voici ta carte de synthèse.",
+    "ru": "Итог подведён. Вот твоя итоговая карточка."
+  },
+  "fmt.choice": {
+    "fr": "Que fais-tu ?",
+    "ru": "Что ты сделаешь?"
+  },
+  "fmt.choiceTimed": {
+    "fr": "Que fais-tu ? · chronométré",
+    "ru": "Что ты сделаешь? · на время"
+  },
+  "fmt.branching": {
+    "fr": "Scénario ramifié",
+    "ru": "Ветвящийся сценарий"
+  },
+  "fmt.spot": {
+    "fr": "Repère la tactique",
+    "ru": "Распознай приём"
+  },
+  "fmt.rank": {
+    "fr": "Classe les réponses",
+    "ru": "Расставь ответы"
+  },
+  "ctx.superieur": {
+    "fr": "Rapport avec un supérieur",
+    "ru": "Отношения с начальником"
+  },
+  "ctx.section": {
+    "fr": "Vie de section",
+    "ru": "Жизнь взвода"
+  },
+  "ctx.commandement": {
+    "fr": "Commandement d'un groupe",
+    "ru": "Командование отделением"
+  },
+  "ctx.instructeur": {
+    "fr": "Relation avec un instructeur",
+    "ru": "Отношения с преподавателем"
+  },
+  "ctx.equipe": {
+    "fr": "Travail en équipe",
+    "ru": "Работа в команде"
+  },
+  "ctx.promotions": {
+    "fr": "Rivalité entre promotions",
+    "ru": "Соперничество между курсами"
+  },
+  "ctx.international": {
+    "fr": "Camarades de plusieurs pays",
+    "ru": "Товарищи из разных стран"
+  },
+  "ctx.rumeurs": {
+    "fr": "Gestion de rumeurs",
+    "ru": "Работа со слухами"
+  },
+  "ctx.consignes": {
+    "fr": "Passage de consignes",
+    "ru": "Передача указаний"
+  },
+  "ctx.internat": {
+    "fr": "Vie à l'internat",
+    "ru": "Жизнь в казарме"
+  },
+  "synth.title": {
+    "fr": "Carte de synthèse",
+    "ru": "Итоговая карточка"
+  },
+  "synth.help": {
+    "fr": "Quelques phrases suffisent. Cette carte reste dans ton journal.",
+    "ru": "Хватит нескольких фраз. Карточка останется в твоём дневнике."
+  },
+  "synth.retained": {
+    "fr": "Ce que j'ai retenu",
+    "ru": "Что я усвоил"
+  },
+  "synth.command": {
+    "fr": "Ce que je garde pour mon futur commandement",
+    "ru": "Что я возьму в будущее командование"
+  },
+  "synth.vulnerability": {
+    "fr": "Ma vulnérabilité sur cette loi",
+    "ru": "Моя уязвимость по этому закону"
+  },
+  "level.observe": {
+    "fr": "Facile · observer",
+    "ru": "Легко · наблюдать"
+  },
+  "level.try": {
+    "fr": "Moyen · essayer",
+    "ru": "Средне · попробовать"
+  },
+  "level.own": {
+    "fr": "Exigeant · assumer",
+    "ru": "Сложно · взять на себя"
+  },
+  "practice.profile": {
+    "fr": "Ton profil sur cette loi (diagnostic)",
+    "ru": "Твой профиль по закону (диагностика)"
+  },
+  "practice.inZone": {
+    "fr": "Dans la zone cible",
+    "ru": "В целевой зоне"
+  },
+  "practice.plan": {
+    "fr": "Ton plan d'action (48 h)",
+    "ru": "Твой план действий (48 ч)"
+  },
+  "practice.minutes": {
+    "fr": "{n} min",
+    "ru": "{n} мин"
+  },
+  "practice.context": {
+    "fr": "Contexte :",
+    "ru": "Обстановка:"
+  },
+  "practice.steps": {
+    "fr": "À faire :",
+    "ru": "Что сделать:"
+  },
+  "practice.safety": {
+    "fr": "Règle de sécurité :",
+    "ru": "Правило безопасности:"
+  },
+  "practice.success": {
+    "fr": "Critère de réussite :",
+    "ru": "Критерий успеха:"
+  },
+  "practice.done": {
+    "fr": "Fait",
+    "ru": "Сделано"
+  },
+  "practice.impossible": {
+    "fr": "Impossible ?",
+    "ru": "Невозможно?"
+  },
+  "practice.replace": {
+    "fr": "Remplacer l'action",
+    "ru": "Заменить действие"
+  },
+  "practice.replaced": {
+    "fr": "Action remplacée par une autre de même niveau.",
+    "ru": "Действие заменено другим того же уровня."
+  },
+  "practice.noReplacement": {
+    "fr": "Aucune autre action de ce niveau : celle-ci est notée impossible.",
+    "ru": "Других действий этого уровня нет: это отмечено как невозможное."
+  },
+  "practice.started": {
+    "fr": "Commencée le {d} · rythme {h} h",
+    "ru": "Начато {d} · темп {h} ч"
+  },
+  "practice.bilan": {
+    "fr": "Passer le bilan (phase 4)",
+    "ru": "Подвести итог (этап 4)"
+  },
+  "practice.bilanIn": {
+    "fr": "Bilan accessible dans {t}",
+    "ru": "Итог откроется через {t}"
+  },
+  "reason.no-occasion": {
+    "fr": "Pas d'occasion",
+    "ru": "Не было случая"
+  },
+  "reason.schedule": {
+    "fr": "Emploi du temps",
+    "ru": "Не позволил распорядок"
+  },
+  "reason.regulation": {
+    "fr": "Risque vis-à-vis du règlement",
+    "ru": "Риск нарушить устав"
+  },
+  "reason.unclear": {
+    "fr": "Consigne pas claire",
+    "ru": "Задание непонятно"
+  },
+  "journal.title": {
+    "fr": "Journal du soir",
+    "ru": "Вечерний дневник"
+  },
+  "journal.tried": {
+    "fr": "Ce que j'ai tenté",
+    "ru": "Что я попробовал"
+  },
+  "journal.happened": {
+    "fr": "Ce qui s'est passé",
+    "ru": "Что произошло"
+  },
+  "journal.redo": {
+    "fr": "Ce que je referais",
+    "ru": "Что я сделал бы снова"
+  },
+  "journal.save": {
+    "fr": "Enregistrer le journal",
+    "ru": "Сохранить запись"
+  },
+  "journal.saved": {
+    "fr": "Journal enregistré.",
+    "ru": "Запись сохранена."
+  },
+  "journal.empty": {
+    "fr": "Écris au moins une réponse.",
+    "ru": "Напиши хотя бы один ответ."
+  },
+  "settings.title": {
+    "fr": "Réglages",
+    "ru": "Настройки"
+  },
+  "settings.rhythm": {
+    "fr": "Rythme par défaut",
+    "ru": "Темп по умолчанию"
+  },
+  "settings.rhythmNote": {
+    "fr": "S'applique aux prochaines lois. Jamais moins de 48 h.",
+    "ru": "Действует для следующих законов. Не меньше 48 часов."
+  },
+  "settings.backup": {
+    "fr": "Sauvegarde",
+    "ru": "Резервная копия"
+  },
+  "settings.backupNote": {
+    "fr": "Exporte un fichier JSON avant de changer de téléphone ou de vider le navigateur.",
+    "ru": "Сохрани файл JSON перед сменой телефона или очисткой браузера."
+  },
+  "settings.export": {
+    "fr": "Exporter la progression",
+    "ru": "Экспортировать прогресс"
+  },
+  "settings.import": {
+    "fr": "Restaurer depuis un fichier",
+    "ru": "Восстановить из файла"
+  },
+  "settings.importConfirm": {
+    "fr": "Remplacer la progression actuelle par celle du fichier ?",
+    "ru": "Заменить текущий прогресс данными из файла?"
+  },
+  "settings.imported": {
+    "fr": "Progression restaurée.",
+    "ru": "Прогресс восстановлен."
+  },
+  "settings.importError": {
+    "fr": "Fichier de sauvegarde illisible ou incompatible.",
+    "ru": "Файл копии не читается или несовместим."
+  },
+  "settings.storage": {
+    "fr": "Stockage local utilisé : {b}",
+    "ru": "Локальное хранилище: {b}"
+  },
+  "settings.clock": {
+    "fr": "Journal de l'horloge",
+    "ru": "Журнал часов"
+  },
+  "settings.noAnomaly": {
+    "fr": "Aucune anomalie d'horloge.",
+    "ru": "Нарушений времени не обнаружено."
+  },
+  "anomaly.rollback": {
+    "fr": "retour en arrière",
+    "ru": "перевод назад"
+  },
+  "anomaly.forward-jump": {
+    "fr": "saut en avant",
+    "ru": "скачок вперёд"
+  },
+  "settings.about": {
+    "fr": "À propos",
+    "ru": "О приложении"
+  },
+  "settings.aboutText": {
+    "fr": "Entraînement personnel inspiré de « Power, les 48 lois du pouvoir » de Robert Greene. Textes reformulés, scénarios fictifs. Fonctionne hors ligne ; aucune donnée ne quitte l'appareil.",
+    "ru": "Личная тренировка по книге Роберта Грина «48 законов власти». Тексты пересказаны, ситуации вымышлены. Работает без сети, данные не покидают устройство."
+  },
+  "settings.cyrTest": {
+    "fr": "Page de contrôle de l'affichage FR / RU",
+    "ru": "Проверка отображения FR / RU"
+  },
+  "settings.reset": {
+    "fr": "Remise à zéro",
+    "ru": "Сброс"
+  },
+  "settings.resetNote": {
+    "fr": "Efface toute la progression (le journal de l'horloge est conservé).",
+    "ru": "Стирает весь прогресс (журнал часов сохраняется)."
+  },
+  "settings.resetBtn": {
+    "fr": "Tout effacer",
+    "ru": "Стереть всё"
+  },
+  "settings.resetConfirm": {
+    "fr": "Effacer définitivement toute la progression ? Exporte d'abord une sauvegarde si tu veux la garder.",
+    "ru": "Окончательно стереть весь прогресс? Сначала сохрани копию, если она нужна."
+  },
+  "dash.reviews": {
+    "fr": "Révisions",
+    "ru": "Повторения"
+  },
+  "dash.reviewsDue": {
+    "fr": "À réviser maintenant",
+    "ru": "Нужно повторить сейчас"
+  },
+  "dash.reviewNext": {
+    "fr": "Prochaine révision : loi {n}, J+{s}, dans {t}.",
+    "ru": "Следующее повторение: закон {n}, на {s}-й день, через {t}."
+  },
+  "dash.reviewNone": {
+    "fr": "Les révisions commencent 7 jours après chaque bilan validé.",
+    "ru": "Повторения начинаются через 7 дней после каждого утверждённого итога."
+  },
+  "dash.reviewAll": {
+    "fr": "Toutes les révisions prévues sont faites.",
+    "ru": "Все запланированные повторения выполнены."
+  },
+  "dash.exam": {
+    "fr": "Mode examen",
+    "ru": "Режим экзамена"
+  },
+  "dash.examText": {
+    "fr": "Questions mélangées des lois terminées, sans aide, en temps limité.",
+    "ru": "Вопросы вперемешку из пройденных законов, без подсказок, с ограничением времени."
+  },
+  "dash.examLocked": {
+    "fr": "Disponible après ton premier bilan validé.",
+    "ru": "Доступен после твоего первого утверждённого итога."
+  },
+  "dash.examGo": {
+    "fr": "Ouvrir le mode examen",
+    "ru": "Открыть режим экзамена"
+  },
+  "dash.carnet": {
+    "fr": "Carnet et export",
+    "ru": "Дневник и экспорт"
+  },
+  "dash.carnetText": {
+    "fr": "Tout ton parcours en français et en russe : à imprimer en PDF ou à télécharger.",
+    "ru": "Весь твой путь на французском и русском: можно распечатать в PDF или скачать."
+  },
+  "dash.carnetGo": {
+    "fr": "Ouvrir le carnet",
+    "ru": "Открыть дневник"
+  },
+  "review.title": {
+    "fr": "Révision à J+{s}",
+    "ru": "Повторение на {s}-й день"
+  },
+  "review.stage": {
+    "fr": "J+{s}",
+    "ru": "{s}-й день"
+  },
+  "review.intro": {
+    "fr": "Quelques questions pour vérifier que la loi est restée en mémoire. Un retour suit chaque réponse. Réussite à partir de {p} %.",
+    "ru": "Несколько вопросов, чтобы проверить, что закон остался в памяти. После каждого ответа — разбор. Зачёт от {p} %."
+  },
+  "review.start": {
+    "fr": "Commencer la révision",
+    "ru": "Начать повторение"
+  },
+  "review.notDue": {
+    "fr": "Cette révision n'est pas encore due.",
+    "ru": "Время этого повторения ещё не наступило."
+  },
+  "review.result": {
+    "fr": "Résultat : {s} %",
+    "ru": "Результат: {s} %"
+  },
+  "review.passed": {
+    "fr": "Révision réussie.",
+    "ru": "Повторение пройдено успешно."
+  },
+  "review.failed": {
+    "fr": "En dessous de {p} % : cette révision reviendra dans 3 jours.",
+    "ru": "Ниже {p} %: это повторение вернётся через 3 дня."
+  },
+  "review.nextOne": {
+    "fr": "Prochaine révision de cette loi : J+{s}, le {d}.",
+    "ru": "Следующее повторение этого закона: на {s}-й день, {d}."
+  },
+  "review.allDone": {
+    "fr": "Cette loi est entièrement révisée.",
+    "ru": "Этот закон полностью повторён."
+  },
+  "review.back": {
+    "fr": "Retour au tableau de bord",
+    "ru": "Вернуться на главную"
+  },
+  "review.go": {
+    "fr": "Réviser",
+    "ru": "Повторить"
+  },
+  "law.reviews": {
+    "fr": "Révisions espacées",
+    "ru": "Интервальные повторения"
+  },
+  "law.reviewPassed": {
+    "fr": "réussie ({b} %)",
+    "ru": "пройдено ({b} %)"
+  },
+  "law.reviewPlanned": {
+    "fr": "prévue le {d}",
+    "ru": "запланировано на {d}"
+  },
+  "law.reviewRetry": {
+    "fr": "à refaire le {d} (meilleur essai : {b} %)",
+    "ru": "переделать {d} (лучшая попытка: {b} %)"
+  },
+  "law.reviewDueNow": {
+    "fr": "à faire maintenant",
+    "ru": "нужно сделать сейчас"
+  },
+  "exam.title": {
+    "fr": "Mode examen",
+    "ru": "Режим экзамена"
+  },
+  "exam.intro": {
+    "fr": "Questions tirées au hasard parmi les lois dont le bilan est validé. Aucun retour pendant l'épreuve : le corrigé complet arrive à la fin. Temps : {s} s par question, au total.",
+    "ru": "Вопросы выбираются случайно из законов с утверждённым итогом. Во время испытания разборов нет: полный разбор будет в конце. Время: {s} с на вопрос, в сумме."
+  },
+  "exam.size": {
+    "fr": "Nombre de questions",
+    "ru": "Количество вопросов"
+  },
+  "exam.sizeN": {
+    "fr": "{n} questions",
+    "ru": "{n} вопросов"
+  },
+  "exam.available": {
+    "fr": "Questions disponibles : {n} · lois terminées : {l}",
+    "ru": "Доступно вопросов: {n} · пройдено законов: {l}"
+  },
+  "exam.start": {
+    "fr": "Commencer l'examen",
+    "ru": "Начать экзамен"
+  },
+  "exam.locked": {
+    "fr": "Le mode examen s'ouvre après ton premier bilan validé.",
+    "ru": "Режим экзамена открывается после твоего первого утверждённого итога."
+  },
+  "exam.timeLeft": {
+    "fr": "Temps restant : {t}",
+    "ru": "Осталось времени: {t}"
+  },
+  "exam.abandon": {
+    "fr": "Abandonner l'examen",
+    "ru": "Прервать экзамен"
+  },
+  "exam.abandonConfirm": {
+    "fr": "Abandonner cet examen ? Il ne sera pas noté.",
+    "ru": "Прервать этот экзамен? Оценка не будет выставлена."
+  },
+  "exam.expired": {
+    "fr": "Temps écoulé : les questions sans réponse comptent zéro.",
+    "ru": "Время вышло: вопросы без ответа оцениваются нулём."
+  },
+  "exam.result": {
+    "fr": "Note : {s} / 100",
+    "ru": "Оценка: {s} из 100"
+  },
+  "exam.answered": {
+    "fr": "{a} réponses sur {n} questions",
+    "ru": "Ответов: {a} из {n} вопросов"
+  },
+  "exam.perLaw": {
+    "fr": "Par loi",
+    "ru": "По законам"
+  },
+  "exam.perAxis": {
+    "fr": "Par axe",
+    "ru": "По осям"
+  },
+  "exam.correction": {
+    "fr": "Corrigé",
+    "ru": "Разбор ответов"
+  },
+  "exam.yourAnswer": {
+    "fr": "Ta réponse",
+    "ru": "Твой ответ"
+  },
+  "exam.best": {
+    "fr": "Meilleure réponse",
+    "ru": "Лучший ответ"
+  },
+  "exam.noAnswer": {
+    "fr": "Sans réponse",
+    "ru": "Нет ответа"
+  },
+  "exam.path": {
+    "fr": "Ton chemin dans le scénario",
+    "ru": "Твой путь в сценарии"
+  },
+  "exam.history": {
+    "fr": "Examens précédents",
+    "ru": "Предыдущие экзамены"
+  },
+  "exam.historyEmpty": {
+    "fr": "Aucun examen pour l'instant.",
+    "ru": "Пока не было ни одного экзамена."
+  },
+  "exam.historyRow": {
+    "fr": "{d} · {n} questions · {s} / 100",
+    "ru": "{d} · вопросов: {n} · {s} из 100"
+  },
+  "exam.again": {
+    "fr": "Nouvel examen",
+    "ru": "Новый экзамен"
+  },
+  "exam.question": {
+    "fr": "Question {i} sur {n}",
+    "ru": "Вопрос {i} из {n}"
+  },
+  "exam.timeoutAnswer": {
+    "fr": "Temps écoulé sur la question",
+    "ru": "Время на вопрос истекло"
+  },
+  "carnet.title": {
+    "fr": "Carnet de formation",
+    "ru": "Дневник подготовки"
+  },
+  "carnet.intro": {
+    "fr": "Ton parcours complet : diagnostics, plans, journaux, bilans, révisions et examens. La langue suit le choix FR, RU ou FR+RU en haut de l'écran.",
+    "ru": "Весь твой путь: диагностики, планы, дневники, итоги, повторения и экзамены. Язык зависит от выбора FR, RU или FR+RU вверху экрана."
+  },
+  "carnet.print": {
+    "fr": "Imprimer ou enregistrer en PDF",
+    "ru": "Распечатать или сохранить в PDF"
+  },
+  "carnet.printTip": {
+    "fr": "Dans la fenêtre d'impression, choisis « Enregistrer au format PDF ». Choisis FR+RU pour un PDF bilingue.",
+    "ru": "В окне печати выбери «Сохранить как PDF». Для двуязычного PDF выбери FR+RU."
+  },
+  "carnet.json": {
+    "fr": "Télécharger le carnet (JSON bilingue)",
+    "ru": "Скачать дневник (двуязычный JSON)"
+  },
+  "carnet.empty": {
+    "fr": "Aucune loi commencée pour l'instant.",
+    "ru": "Пока не начат ни один закон."
+  },
+  "carnet.generated": {
+    "fr": "Édité le {d}",
+    "ru": "Составлено {d}"
+  },
+  "carnet.profile": {
+    "fr": "Profil global",
+    "ru": "Общий профиль"
+  },
+  "carnet.started": {
+    "fr": "Commencée le {d} · rythme {h} h",
+    "ru": "Закон начат {d} · ритм работы {h} ч"
+  },
+  "carnet.diagnostic": {
+    "fr": "Diagnostic",
+    "ru": "Диагностика"
+  },
+  "carnet.bilan": {
+    "fr": "Bilan : avant → après",
+    "ru": "Итог: до → после"
+  },
+  "carnet.plan": {
+    "fr": "Plan d'action",
+    "ru": "План действий"
+  },
+  "carnet.done": {
+    "fr": "fait",
+    "ru": "выполнено"
+  },
+  "carnet.notDone": {
+    "fr": "non fait",
+    "ru": "не выполнено"
+  },
+  "carnet.replaced": {
+    "fr": "Actions remplacées",
+    "ru": "Заменённые действия"
+  },
+  "carnet.journal": {
+    "fr": "Journal du soir",
+    "ru": "Вечерний дневник"
+  },
+  "carnet.self": {
+    "fr": "Auto-évaluation (1 à 5)",
+    "ru": "Самооценка (от 1 до 5)"
+  },
+  "carnet.reviews": {
+    "fr": "Révisions",
+    "ru": "Повторения"
+  },
+  "carnet.exams": {
+    "fr": "Examens",
+    "ru": "Экзамены"
+  },
+  "carnet.notYet": {
+    "fr": "pas encore faite",
+    "ru": "ещё не выполнено"
+  }
+}

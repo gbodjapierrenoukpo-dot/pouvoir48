@@ -1,0 +1,13 @@
+/* Impression / « Enregistrer en PDF » : fond blanc, police embarquée par le navigateur. */
+:root { --bg: #fff; --panel: #fff; --panel-2: #f3f3f3; --line: #bbb; --text: #111; --muted: #555; --accent: #6b5313; }
+body { background: #fff; color: #111; font-size: 11pt; }
+.top, .btn, .langs, .gear, details.imp, form button, .noprint, .flash { display: none !important; }
+.card { break-inside: avoid; border-color: #bbb; }
+.bi-ru { color: #233; }
+a { color: #111; text-decoration: none; }
+.carnet-law { break-before: page; }
+.carnet-law:first-of-type { break-before: auto; }
+.bar { border: 1px solid #999; }
+.bar .fill { background: #6b5313 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.bi { display: block; }
+.bi-fr, .bi-ru { display: block; }

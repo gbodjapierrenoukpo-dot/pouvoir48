@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contrôle FR / RU · Проверка FR / RU</title>
+  <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="../css/print.css" media="print">
+  <style>
+    .sample { font-size: 1.1rem; }
+    .w400 { font-weight: 400; } .w700 { font-weight: 700; }
+    table { width: 100%; table-layout: fixed; }
+    td { padding: .3rem .5rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+    td:first-child { width: 6.5rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Contrôle d'affichage · Проверка отображения</h1>
+  <p class="muted">Chaque ligne doit s'afficher sans carré vide ni point d'interrogation, à l'écran et dans l'aperçu d'impression (« Enregistrer en PDF »).<br>
+  Каждая строка должна отображаться без пустых квадратов и знаков вопроса — на экране и при печати («Сохранить как PDF»).</p>
+  <section class="card">
+    <table>
+      <tr><td>Alphabet RU</td><td class="sample w400">АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ абвгдеёжзийклмнопрстуфхцчшщъыьэюя</td></tr>
+      <tr><td>Gras RU</td><td class="sample w700">Никогда не затмевайте господина. Всегда говорите меньше.</td></tr>
+      <tr><td>Accents FR</td><td class="sample w400">àâäéèêëîïôöùûüÿçœæ ÀÂÉÈÊËÎÏÔÙÛÇŒÆ « guillemets » — tiret</td></tr>
+      <tr><td>Mixte</td><td class="sample">Loi 1 · Закон 1 — « Je verrai » / «Посмотрим» № 48</td></tr>
+      <tr><td>Militaire</td><td class="sample">командир взвода, старшина, наряд, вечерняя поверка, курсант</td></tr>
+    </table>
+    <p id="font" class="small muted"></p>
+    <button class="btn" onclick="print()">Aperçu PDF · Предпросмотр PDF</button>
+  </section>
+</main>
+<script>
+  // Indique si PT Sans est chargée ou si l'on est sur une police système de repli.
+  document.fonts.ready.then(() => {
+    const ok = [...document.fonts].some((f) => f.family.replace(/"/g, '') === 'PT Sans' && f.status === 'loaded');
+    document.getElementById('font').textContent = ok
+      ? 'Police : PT Sans (embarquée) · Шрифт: PT Sans (встроенный)'
+      : 'Police : système (repli) · Шрифт: системный (запасной)';
+  });
+</script>
+</body>
+</html>

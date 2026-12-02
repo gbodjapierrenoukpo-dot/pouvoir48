@@ -1,0 +1,476 @@
+{
+  "$schema": "../../schema/law.schema.json",
+  "schemaVersion": 1,
+  "id": "law-04",
+  "number": 4,
+  "title": { "fr": "Dites-en toujours moins que nécessaire", "ru": "Всегда говорите меньше, чем кажется необходимым", "en": "Always Say Less Than Necessary" },
+  "ethics": {
+    "mode": "direct",
+    "note": {
+      "fr": "La loi s'applique telle quelle. L'appli entraîne aussi le revers que le livre signale : face à un supérieur, le silence inquiète. L'axe « rendre compte » vérifie que l'économie de parole ne devient pas du mutisme.",
+      "ru": "Закон применяется как есть. Приложение тренирует и обратную сторону, о которой предупреждает книга: перед начальником молчание тревожит. Шкала «докладывать» следит, чтобы сдержанность не превратилась в немоту."
+    }
+  },
+  "summary": {
+    "core": {
+      "fr": "Plus on parle, plus on paraît ordinaire et moins on semble maître de soi. Celui qui parle peu intrigue : les autres cherchent à deviner ses pensées, comblent ses silences et révèlent en chemin leurs propres intentions. Ses rares paroles prennent du poids. Et moins on parle, moins on risque la phrase de trop, celle qu'on ne peut plus reprendre.",
+      "ru": "Чем больше человек говорит, тем заурядней он выглядит и тем меньше кажется хозяином себе. Немногословный интригует: другие пытаются угадать его мысли, заполняют паузы и по пути выдают собственные намерения. Его редкие слова приобретают вес. И чем меньше говоришь, тем меньше риск сказать лишнюю фразу — ту, которую уже не вернёшь."
+    },
+    "transgressions": [
+      { "fr": "Le héros qui se met à parler : sa légende tient tant qu'il se tait, et chaque fanfaronnade la détruit.", "ru": "Герой, который начинает говорить: его легенда держится, пока он молчит, и каждая похвальба её разрушает." },
+      { "fr": "Le sarcasme lancé pour le plaisir de l'instant, qui coûte bien plus cher que ce qu'il rapporte.", "ru": "Колкость ради минутного удовольствия, которая обходится гораздо дороже, чем приносит." },
+      { "fr": "Exposer en détail ses doutes et ses hésitations : la volonté du chef doit paraître ferme.", "ru": "Подробно выкладывать свои сомнения и колебания: воля командира должна казаться твёрдой." },
+      { "fr": "Combler un silence par nervosité, et livrer ainsi ce qu'on voulait garder.", "ru": "Заполнить паузу от волнения и тем самым выдать то, что хотел сохранить." }
+    ],
+    "vigilance": [
+      { "fr": "Les mots sortis ne reviennent pas : contrôle-les avant, surtout l'ironie.", "ru": "Сказанное не вернёшь: следи за словами заранее, особенно за иронией." },
+      { "fr": "Celui qui se tait en face de toi peut te pousser à parler : écoute ton propre débit.", "ru": "Тот, кто молчит напротив, может вынуждать тебя говорить: прислушивайся к собственному потоку слов." },
+      { "fr": "A contrario : face à un supérieur, le silence peut éveiller le soupçon, et une parole trop vague prête à des lectures imprévues.", "ru": "Обратная сторона: перед начальником молчание может вызвать подозрение, а слишком туманные слова толкуют непредсказуемо." },
+      { "fr": "A contrario encore : un flot de paroles peut servir de diversion. Le bavard passe pour inoffensif.", "ru": "И ещё: поток слов может служить отвлекающим манёвром. Болтуна считают безобидным." }
+    ]
+  },
+  "apply": {
+    "fr": "Réponds court. Laisse les autres parler les premiers et le plus longtemps. Livre tes pensées au compte-gouttes. Face à une demande, un « je verrai » garde la décision entre tes mains. Tiens surtout ta langue quand l'ironie te démange. Mais rends toujours compte à tes chefs avec précision : bref ne veut pas dire muet.",
+    "ru": "Отвечай коротко. Пусть другие говорят первыми и дольше. Выдавай свои мысли по капле. На просьбу ответ «посмотрим» оставляет решение за тобой. Особенно держи язык за зубами, когда тянет съязвить. Но начальству всегда докладывай точно: коротко — не значит молча."
+  },
+  "defend": {
+    "fr": "Quand ton interlocuteur se tait et te laisse parler, mesure ce que tu livres : ce silence travaille peut-être contre toi. Repère aussi l'inverse : celui qui t'étourdit d'un flot de paroles pendant qu'autre chose se joue. Avant de répondre à une question insistante, demande-toi qui a besoin de cette information.",
+    "ru": "Когда собеседник молчит и даёт тебе говорить, взвешивай, что ты выдаёшь: возможно, это молчание работает против тебя. Замечай и обратное: того, кто оглушает потоком слов, пока происходит что-то другое. Прежде чем ответить на настойчивый вопрос, спроси себя, кому нужны эти сведения."
+  },
+  "axes": [
+    { "id": "DIS", "label": { "fr": "Économie de parole", "ru": "Экономия слов" },
+      "low": { "fr": "Tu en dis trop, et trop tôt.", "ru": "Ты говоришь лишнее и слишком рано." },
+      "high": { "fr": "Ton silence finit par inquiéter.", "ru": "Твоё молчание начинает тревожить." },
+      "target": [60, 85] },
+    { "id": "MAI", "label": { "fr": "Tenir sa langue", "ru": "Держать язык за зубами" },
+      "low": { "fr": "La réplique part avant la réflexion.", "ru": "Реплика вылетает раньше мысли." },
+      "high": { "fr": "Tu ravales même ce qui serait utile.", "ru": "Ты сдерживаешь даже полезное." },
+      "target": [60, 92] },
+    { "id": "HIE", "label": { "fr": "Rendre compte juste et bref", "ru": "Докладывать точно и кратко" },
+      "low": { "fr": "Tes comptes rendus sont trop longs ou trop vagues.", "ru": "Твои доклады слишком длинные или слишком туманные." },
+      "high": { "fr": "Tu rends compte de tout, même du superflu.", "ru": "Ты докладываешь обо всём, даже о лишнем." },
+      "target": [60, 90] },
+    { "id": "DEF", "label": { "fr": "Ne pas se laisser tirer les vers du nez", "ru": "Не давать себя разговорить и выведать" },
+      "low": { "fr": "On te fait parler facilement.", "ru": "Тебя легко разговорить." },
+      "high": { "fr": "Tu te fermes même avec tes alliés.", "ru": "Ты закрываешься даже перед своими." },
+      "target": [55, 95] }
+  ],
+  "diagnostic": {
+    "estimatedMin": 6,
+    "items": [
+      {
+        "id": "d04-1", "type": "choice", "context": "instructeur",
+        "prompt": { "fr": "Oral de tactique. L'examinateur te pose une question dont la réponse tient en deux phrases. Tu la connais bien.", "ru": "Устный экзамен по тактике. Экзаменатор задаёт вопрос, ответ на который укладывается в две фразы. Ты его хорошо знаешь." },
+        "options": [
+          { "id": "a", "text": { "fr": "Je réponds en deux phrases et je m'arrête.", "ru": "Отвечаю двумя фразами и замолкаю." },
+            "weights": { "DIS": 3, "HIE": 2, "MAI": 1 },
+            "feedback": { "fr": "Net et sûr : tu laisses l'examinateur relancer s'il le veut.", "ru": "Чётко и уверенно: если экзаменатор захочет, сам задаст следующий вопрос." } },
+          { "id": "b", "text": { "fr": "Je développe cinq minutes pour montrer tout ce que je sais.", "ru": "Пять минут развиваю тему, чтобы показать всё, что знаю." },
+            "weights": { "DIS": -2, "MAI": -1, "HIE": -1 },
+            "feedback": { "fr": "Plus tu parles, plus tu offres de prises à l'erreur.", "ru": "Чем дольше говоришь, тем больше поводов для ошибки." } },
+          { "id": "c", "text": { "fr": "Je réponds d'un mot, l'air entendu.", "ru": "Отвечаю одним словом с многозначительным видом." },
+            "weights": { "DIS": 1, "HIE": -2 },
+            "feedback": { "fr": "Trop peu face à un examinateur : il peut y voir de l'insolence ou de l'ignorance.", "ru": "Для экзаменатора слишком мало: он может увидеть в этом дерзость или незнание." } }
+        ]
+      },
+      {
+        "id": "d04-2", "type": "choice", "context": "internat", "timeLimitSec": 10,
+        "prompt": { "fr": "Devant toute la chambrée, un camarade fait une blague lourde sur ton pays. Une réplique cinglante te vient aussitôt.", "ru": "При всей казарме товарищ отпускает грубую шутку о твоей стране. На языке сразу вертится едкий ответ." },
+        "timeoutWeights": { "DIS": 1 },
+        "options": [
+          { "id": "a", "text": { "fr": "Je la lance : il l'a bien cherché.", "ru": "Выдаю её: сам напросился." },
+            "weights": { "MAI": -3, "DIS": -2 },
+            "feedback": { "fr": "Le plaisir dure une seconde ; la rancune, des mois.", "ru": "Удовольствие длится секунду, обида — месяцы." } },
+          { "id": "b", "text": { "fr": "Je souris sans rien dire. Si besoin, je lui en parlerai seul à seul.", "ru": "Молча улыбаюсь. Если понадобится, поговорю с ним один на один." },
+            "weights": { "MAI": 3, "DIS": 2 },
+            "feedback": { "fr": "Ton calme le laisse seul avec sa blague. Le public le remarque.", "ru": "Твоё спокойствие оставляет его наедине с его шуткой. Все это видят." } },
+          { "id": "c", "text": { "fr": "Je réponds calmement : « Tu y es déjà allé ? »", "ru": "Спокойно отвечаю: «А ты там бывал?»" },
+            "weights": { "MAI": 2, "DIS": 1 },
+            "feedback": { "fr": "Une seule question, calme : elle suffit à le faire réfléchir.", "ru": "Один спокойный вопрос — и этого хватает, чтобы он задумался." } }
+        ]
+      },
+      {
+        "id": "d04-3", "type": "branching", "context": "superieur",
+        "start": "n1",
+        "nodes": {
+          "n1": {
+            "prompt": { "fr": "Ton chef de section te convoque : « Que s'est-il passé hier soir dans la chambre 12 ? » Il y a eu du bruit après l'extinction des feux. Tu étais là, mais tu n'en es pas responsable.", "ru": "Командир взвода вызывает тебя: «Что вчера вечером было в двенадцатой комнате?» После отбоя там шумели. Ты там был, но сам не шумел и ни в чём не виноват." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je raconte tout en détail : qui a fait quoi, et ce que j'en pense.", "ru": "Рассказываю всё подробно: кто что делал и что я об этом думаю." },
+                "weights": { "DIS": -2, "DEF": -1, "HIE": -1 }, "next": "n2a",
+                "feedback": { "fr": "Tes opinions s'ajoutent aux faits : tu en dis plus qu'on ne t'en demande.", "ru": "К фактам ты добавляешь мнения: говоришь больше, чем спрашивают." } },
+              { "id": "b", "text": { "fr": "Je rends compte des faits, brièvement, sans commentaire.", "ru": "Коротко докладываю факты, без комментариев." },
+                "weights": { "DIS": 2, "HIE": 3, "MAI": 1 },
+                "feedback": { "fr": "Exact, utile, sans prise : le compte rendu parfait.", "ru": "Точно, полезно, без зацепок: идеальный доклад." } },
+              { "id": "c", "text": { "fr": "« Je ne sais pas, mon lieutenant. »", "ru": "«Не знаю, товарищ лейтенант»." },
+                "weights": { "HIE": -2, "DIS": 1 }, "next": "n2c",
+                "feedback": { "fr": "Il sait que tu étais là : ton silence devient suspect.", "ru": "Он знает, что ты там был: твоё молчание становится подозрительным." } }
+            ]
+          },
+          "n2a": {
+            "prompt": { "fr": "Il prend des notes, puis : « Et toi, tu parlais aussi après l'extinction ? »", "ru": "Он что-то записывает, потом спрашивает: «А ты сам тоже разговаривал после отбоя?»" },
+            "options": [
+              { "id": "a", "text": { "fr": "Je me justifie longuement.", "ru": "Долго оправдываюсь." },
+                "weights": { "DIS": -2, "MAI": -1 },
+                "feedback": { "fr": "Chaque justification ouvre une nouvelle question.", "ru": "Каждое оправдание порождает новый вопрос." } },
+              { "id": "b", "text": { "fr": "« Oui, mon lieutenant, deux minutes. »", "ru": "«Так точно, товарищ лейтенант, пару минут»." },
+                "weights": { "DIS": 2, "HIE": 1 },
+                "feedback": { "fr": "Bref et vrai : l'affaire s'arrête là.", "ru": "Коротко и честно: на этом всё." } }
+            ]
+          },
+          "n2c": {
+            "prompt": { "fr": "Il insiste, soupçonneux : « Tu étais pourtant dans la chambre. »", "ru": "Он настаивает с подозрением: «Ты ведь был в комнате»." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je donne alors les faits, brièvement.", "ru": "Тогда коротко излагаю факты." },
+                "weights": { "HIE": 2, "DIS": 1 },
+                "feedback": { "fr": "Tu rattrapes : le silence face au chef inquiète, le fait bref rassure.", "ru": "Ты исправляешься: молчание перед начальником тревожит, короткий факт успокаивает." } },
+              { "id": "b", "text": { "fr": "Je maintiens mon silence.", "ru": "Продолжаю молчать." },
+                "weights": { "HIE": -2, "MAI": -1 },
+                "feedback": { "fr": "C'est l'« a contrario » de la loi : ton silence nourrit le soupçon.", "ru": "Это «обратная сторона» закона: молчание питает подозрение." } }
+            ]
+          }
+        }
+      },
+      {
+        "id": "d04-4", "type": "spot", "context": "superieur",
+        "prompt": { "fr": "Lors d'un entretien, un officier d'un autre service parle très peu. Il hoche la tête et laisse de longs silences. Tu te surprends à lui raconter tes difficultés, tes projets, tes doutes sur ta section.", "ru": "На беседе офицер из другой службы почти ничего не говорит. Он кивает и выдерживает долгие паузы. Ты ловишь себя на том, что рассказываешь ему о своих трудностях, планах и сомнениях насчёт взвода." },
+        "weightsCorrect": { "DEF": 3, "DIS": 1 },
+        "weightsWrong": { "DEF": -2 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Le silence calculé : il te laisse combler le vide et livrer ce que tu n'aurais pas dit.", "ru": "Рассчитанное молчание: он даёт тебе заполнить пустоту и выдать то, чего ты не сказал бы." },
+            "feedback": { "fr": "Exact. Réponds à la question posée, puis tais-toi à ton tour.", "ru": "Верно. Ответь на заданный вопрос и тоже замолчи." } },
+          { "id": "b", "text": { "fr": "Il est timide.", "ru": "Он просто стеснительный." },
+            "feedback": { "fr": "Un timide ne mène pas l'entretien. Ici, c'est le silence qui le mène.", "ru": "Стеснительный не ведёт беседу. Здесь её ведёт молчание." } },
+          { "id": "c", "text": { "fr": "Il ne t'écoute pas.", "ru": "Он тебя не слушает." },
+            "feedback": { "fr": "Au contraire, il écoute tout.", "ru": "Наоборот, он слушает всё." } }
+        ]
+      },
+      {
+        "id": "d04-5", "type": "rank", "context": "consignes",
+        "prompt": { "fr": "Fin de ta garde : tu passes les consignes à ton remplaçant. Classe les façons de faire, de la meilleure à la pire.", "ru": "Конец наряда: ты сдаёшь дежурство сменщику. Расставь способы от лучшего к худшему." },
+        "weights": { "HIE": 2, "DIS": 1 },
+        "idealOrder": ["a", "b", "c"],
+        "options": [
+          { "id": "a", "text": { "fr": "Les trois points essentiels, clairs, puis « Des questions ? ».", "ru": "Три главных пункта, чётко, затем: «Вопросы есть?»" },
+            "feedback": { "fr": "L'essentiel passe, rien ne se perd.", "ru": "Главное передано, ничего не потеряно." } },
+          { "id": "b", "text": { "fr": "Lire tout le registre en détail.", "ru": "Зачитать весь журнал целиком." },
+            "feedback": { "fr": "Complet, mais l'essentiel se noie.", "ru": "Полно, но главное тонет в деталях." } },
+          { "id": "c", "text": { "fr": "« Rien à signaler, tout est normal. »", "ru": "«Без происшествий, всё в порядке»." },
+            "feedback": { "fr": "Trop peu : une consigne omise peut coûter cher.", "ru": "Слишком мало: пропущенное указание может дорого обойтись." } }
+        ]
+      },
+      {
+        "id": "d04-6", "type": "choice", "context": "rumeurs",
+        "prompt": { "fr": "On parle d'une inspection surprise de ta section. Tu as entendu le capitaine en parler. Un élève te demande : « Tu sais quelque chose ? »", "ru": "Ходят слухи о внезапной проверке вашего взвода. Ты слышал, как об этом говорил капитан. Курсант спрашивает: «Ты что-нибудь знаешь?»" },
+        "options": [
+          { "id": "a", "text": { "fr": "Je raconte ce que j'ai entendu.", "ru": "Пересказываю то, что слышал." },
+            "weights": { "DIS": -3, "DEF": -1 },
+            "feedback": { "fr": "Tu deviens la source de la rumeur, et le capitaine le saura.", "ru": "Ты становишься источником слуха, и капитан об этом узнает." } },
+          { "id": "b", "text": { "fr": "« Rien de précis. »", "ru": "«Ничего определённого»." },
+            "weights": { "DIS": 2, "DEF": 1 },
+            "feedback": { "fr": "Vrai, bref, et la conversation s'éteint.", "ru": "Правда, коротко, и разговор угасает." } },
+          { "id": "c", "text": { "fr": "Je souris et je laisse entendre que j'en sais plus.", "ru": "Улыбаюсь и даю понять, что знаю больше." },
+            "weights": { "DIS": -1, "MAI": -1 },
+            "feedback": { "fr": "Un sous-entendu fait courir la rumeur aussi vite qu'une phrase.", "ru": "Намёк разносит слух так же быстро, как слова." } }
+        ]
+      },
+      {
+        "id": "d04-7", "type": "spot", "context": "internat",
+        "prompt": { "fr": "Le soir, un élève retient le sergent de service par un long bavardage sur le football, plein d'anecdotes, pendant qu'un autre élève quitte discrètement le couloir.", "ru": "Вечером курсант задерживает дежурного сержанта долгой болтовнёй о футболе, полной баек, а другой курсант тем временем незаметно уходит из коридора." },
+        "weightsCorrect": { "DEF": 3 },
+        "weightsWrong": { "DEF": -2 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Le flot de paroles sert de diversion : le bavard passe pour inoffensif.", "ru": "Поток слов служит отвлекающим манёвром: болтуна считают безобидным." },
+            "feedback": { "fr": "Exact. C'est l'autre « a contrario » de la loi.", "ru": "Верно. Это вторая «обратная сторона» закона." } },
+          { "id": "b", "text": { "fr": "Le sergent et l'élève sont simplement amis.", "ru": "Сержант и курсант просто дружат." },
+            "feedback": { "fr": "Regarde ce qui se passe pendant la conversation.", "ru": "Посмотри, что происходит во время разговора." } },
+          { "id": "c", "text": { "fr": "L'élève cherche à se faire bien voir.", "ru": "Курсант хочет выслужиться перед сержантом." },
+            "feedback": { "fr": "Le timing dit autre chose.", "ru": "Время говорит о другом." } }
+        ]
+      }
+    ]
+  },
+  "actions": [
+    { "id": "a04-obs-1", "level": "observe", "durationMin": 10, "targets": [{ "axis": "DIS", "when": "low" }],
+      "title": { "fr": "Qui parle, qui est écouté ?", "ru": "Кто говорит, а кого слушают?" },
+      "context": { "fr": "Un repas, une pause ou une réunion de section.", "ru": "Обед, перерыв или собрание взвода." },
+      "steps": { "fr": "Note qui parle le plus et qui est le plus écouté. Est-ce la même personne ?", "ru": "Отметь, кто говорит больше всех и кого больше всех слушают. Это один и тот же человек?" },
+      "safety": { "fr": "Tu observes sans le faire remarquer et sans en parler après.", "ru": "Наблюдай незаметно и потом это не обсуждай." },
+      "success": { "fr": "Deux noms (ou rôles) notés, et ta conclusion en une phrase.", "ru": "Записаны два имени (или роли) и вывод в одной фразе." } },
+    { "id": "a04-obs-2", "level": "observe", "durationMin": 5, "targets": [{ "axis": "MAI", "when": "low" }],
+      "title": { "fr": "Le compteur d'ironie", "ru": "Счётчик иронии" },
+      "context": { "fr": "Toute une journée, de la diane à l'extinction des feux.", "ru": "В течение всего дня, от подъёма и до самого отбоя." },
+      "steps": { "fr": "Chaque fois que tu as envie d'une remarque ironique, fais une marque. Le soir, note la plus tentante et ce qu'elle t'aurait coûté.", "ru": "Каждый раз, когда хочется съязвить, ставь отметку. Вечером запиши самую соблазнительную колкость и чего бы она тебе стоила." },
+      "safety": { "fr": "Les marques restent dans ton carnet, sans aucun nom.", "ru": "Отметки остаются в твоём блокноте, без всяких имён." },
+      "success": { "fr": "Le total, plus une remarque analysée.", "ru": "Подсчитан итог и разобрана одна колкость." } },
+    { "id": "a04-obs-3", "level": "observe", "durationMin": 10, "targets": [{ "axis": "DEF", "when": "low" }, { "axis": "DIS", "when": "any" }],
+      "title": { "fr": "Le silence qui fait parler", "ru": "Молчание, которое развязывает языки" },
+      "context": { "fr": "Un briefing ou un entretien conduit par un cadre peu loquace.", "ru": "Инструктаж или беседа, которую ведёт немногословный командир." },
+      "steps": { "fr": "Observe comment les autres comblent ses silences et ce qu'ils révèlent en le faisant.", "ru": "Наблюдай, как другие заполняют его паузы и что при этом выдают." },
+      "safety": { "fr": "Observation seulement, sans commentaire après coup.", "ru": "Только наблюдение, без обсуждения потом." },
+      "success": { "fr": "Un exemple d'information livrée « pour remplir ».", "ru": "Один пример сведений, выданных «чтобы заполнить паузу»." } },
+    { "id": "a04-obs-4", "level": "observe", "durationMin": 5, "targets": [{ "axis": "HIE", "when": "low" }, { "axis": "DIS", "when": "high" }],
+      "title": { "fr": "Anatomie d'un bon compte rendu", "ru": "Как устроен хороший доклад" },
+      "context": { "fr": "Un élève ou un sergent qui rend compte à un officier.", "ru": "Курсант или сержант докладывает офицеру." },
+      "steps": { "fr": "Mesure sa durée et repère sa structure : le fait, la situation, le besoin.", "ru": "Засеки время и выдели структуру: факт, обстановка, что требуется." },
+      "safety": { "fr": "Tu restes à ta place, sans t'approcher pour écouter.", "ru": "Оставайся на своём месте, не подходи ближе, чтобы подслушать." },
+      "success": { "fr": "Durée notée, et les trois parties identifiées.", "ru": "Записано время и выделены три части." } },
+    { "id": "a04-try-1", "level": "try", "durationMin": 5, "targets": [{ "axis": "DIS", "when": "low" }],
+      "title": { "fr": "La règle des trois phrases", "ru": "Правило трёх фраз" },
+      "context": { "fr": "Une journée de cours et de service.", "ru": "Один день занятий и службы." },
+      "steps": { "fr": "Réponds à toute question en trois phrases au maximum. Le soir, note la fois où c'était le plus dur.", "ru": "На любой вопрос отвечай не больше чем тремя фразами. Вечером запиши, когда было труднее всего." },
+      "safety": { "fr": "En cas de sécurité ou de santé, dis tout ce qui est nécessaire.", "ru": "Если дело касается безопасности или здоровья, говори всё необходимое." },
+      "success": { "fr": "Règle tenue toute la journée, avec au plus deux écarts.", "ru": "Правило соблюдалось весь день, не больше двух отступлений." } },
+    { "id": "a04-try-2", "level": "try", "durationMin": 3, "targets": [{ "axis": "MAI", "when": "low" }, { "axis": "DIS", "when": "any" }],
+      "title": { "fr": "Trois secondes avant de répondre", "ru": "Три секунды перед ответом" },
+      "context": { "fr": "Conversations ordinaires avec des camarades.", "ru": "Обычные повседневные разговоры с товарищами." },
+      "steps": { "fr": "Au moins cinq fois aujourd'hui, laisse passer trois secondes avant de répondre. Remarque ce que tu n'as finalement pas dit.", "ru": "Хотя бы пять раз за день выжди три секунды перед ответом. Заметь, чего ты в итоге так и не сказал." },
+      "safety": { "fr": "Jamais face à un ordre ou un appel : là, on répond aussitôt.", "ru": "Никогда при получении приказа или на перекличке: там отвечают сразу." },
+      "success": { "fr": "Cinq pauses faites, et une phrase évitée.", "ru": "Сделано пять пауз, одна лишняя фраза не сказана." } },
+    { "id": "a04-try-3", "level": "try", "durationMin": 3, "targets": [{ "axis": "DEF", "when": "low" }],
+      "title": { "fr": "Répondre court, retourner la question", "ru": "Ответить коротко и вернуть вопрос" },
+      "context": { "fr": "Quelqu'un insiste sur tes affaires : notes, permission, famille, projets.", "ru": "Кто-то настойчиво расспрашивает о твоих делах: оценках, увольнении, семье, планах." },
+      "steps": { "fr": "Réponds en une phrase, puis pose une question sur lui. Observe ce que tu apprends.", "ru": "Ответь одной фразой, а потом задай вопрос о нём. Посмотри, что узнаешь." },
+      "safety": { "fr": "Reste cordial, sans enquêter sur sa vie privée.", "ru": "Будь доброжелателен и не лезь в его личную жизнь." },
+      "success": { "fr": "Tu as livré moins que lui.", "ru": "Ты рассказал меньше, чем он." } },
+    { "id": "a04-try-4", "level": "try", "durationMin": 3, "targets": [{ "axis": "HIE", "when": "low" }, { "axis": "DIS", "when": "high" }],
+      "title": { "fr": "Compte rendu en vingt secondes", "ru": "Доклад за двадцать секунд" },
+      "context": { "fr": "Ton prochain compte rendu : chambrée, service, mission confiée.", "ru": "Твой следующий доклад: по комнате, по наряду, по поручению." },
+      "steps": { "fr": "Structure-le en trois temps : fait, situation, besoin. Chronomètre-toi mentalement.", "ru": "Построй его в три шага: факт, обстановка, что требуется. Мысленно засеки время." },
+      "safety": { "fr": "Ne supprime aucune information de sécurité pour gagner du temps.", "ru": "Не выбрасывай ради краткости сведения о безопасности." },
+      "success": { "fr": "Moins de vingt secondes, et aucune question de clarification.", "ru": "Меньше двадцати секунд, и уточняющих вопросов не было." } },
+    { "id": "a04-own-1", "level": "own", "durationMin": 10, "targets": [{ "axis": "DIS", "when": "low" }, { "axis": "HIE", "when": "any" }],
+      "title": { "fr": "Une seule prise de parole", "ru": "Одно выступление" },
+      "context": { "fr": "Une réunion de section ou de groupe de travail.", "ru": "Собрание взвода или рабочей группы." },
+      "steps": { "fr": "Ne parle qu'une fois, vers la fin, pour une seule idée préparée. Observe son effet.", "ru": "Выступи только один раз, ближе к концу, с одной продуманной мыслью. Посмотри, как она подействует." },
+      "safety": { "fr": "Si l'on t'interroge directement, tu réponds normalement.", "ru": "Если к тебе обращаются напрямую, отвечай как обычно." },
+      "success": { "fr": "Une intervention, reprise ou discutée par les autres.", "ru": "Одно выступление, которое подхватили или обсудили." } },
+    { "id": "a04-own-2", "level": "own", "durationMin": 3, "targets": [{ "axis": "MAI", "when": "low" }],
+      "title": { "fr": "Laisser passer la provocation", "ru": "Пропустить подначку" },
+      "context": { "fr": "Une pique en chambrée, au sport ou au réfectoire.", "ru": "Подколка в казарме, на спорте или в столовой." },
+      "steps": { "fr": "Ne réponds pas sur le moment. Plus tard, réponds en une phrase calme, ou pas du tout.", "ru": "Не отвечай сразу. Позже ответь одной спокойной фразой — или вообще не отвечай." },
+      "safety": { "fr": "Pas de vengeance différée : la phrase reste neutre.", "ru": "Никакой отложенной мести: фраза остаётся нейтральной." },
+      "success": { "fr": "Aucune réplique à chaud, et la tension retombée.", "ru": "Ни одной реплики сгоряча, напряжение спало." } },
+    { "id": "a04-own-3", "level": "own", "durationMin": 10, "targets": [{ "axis": "DEF", "when": "low" }, { "axis": "MAI", "when": "any" }],
+      "title": { "fr": "Tenir face au silence", "ru": "Выдержать чужое молчание" },
+      "context": { "fr": "Un entretien avec un instructeur ou un officier qui laisse des silences.", "ru": "Беседа с преподавателем или офицером, который держит паузы." },
+      "steps": { "fr": "Réponds à la question, puis tais-toi et attends qu'il reprenne. Ne comble pas le vide.", "ru": "Ответь на вопрос, а потом замолчи и дождись, пока он заговорит. Не заполняй тишину." },
+      "safety": { "fr": "Rester poli : tu soutiens le regard sans défier.", "ru": "Сохраняй вежливость: выдерживай взгляд, но без вызова." },
+      "success": { "fr": "Au moins un silence tenu jusqu'à ce qu'il reprenne la parole.", "ru": "Хотя бы одна пауза выдержана до тех пор, пока он не заговорил." } },
+    { "id": "a04-own-4", "level": "own", "durationMin": 3, "targets": [{ "axis": "HIE", "when": "low" }, { "axis": "DIS", "when": "high" }],
+      "title": { "fr": "Rendre compte sans attendre", "ru": "Доложить, не дожидаясь вопроса" },
+      "context": { "fr": "Ton chef ignore un fait qui le concerne (matériel, absence, retard).", "ru": "Командир не знает о факте, который его касается (имущество, отсутствие, задержка)." },
+      "steps": { "fr": "Va le voir de toi-même et rends compte en vingt secondes. Pas de commentaire.", "ru": "Сам подойди к нему и доложи за двадцать секунд. Без комментариев." },
+      "safety": { "fr": "Les faits seulement, jamais de jugement sur un camarade.", "ru": "Только факты, никаких оценок поведения товарищей." },
+      "success": { "fr": "Le chef est informé avant qu'il ne l'apprenne ailleurs.", "ru": "Командир узнал это от тебя раньше, чем от других." } },
+    {"id":"a04-obs-5","level":"observe","durationMin":8,"targets":[{"axis":"DIS","when":"high"},{"axis":"MAI","when":"high"}],"title":{"fr":"Ce que coûte un silence","ru":"Во что обходится молчание"},"context":{"fr":"Vie de section, passations de consignes, travaux de groupe.","ru":"Жизнь взвода, сдача дежурств, групповая работа."},"steps":{"fr":"Repère un malentendu né d'un silence : une consigne non transmise, un chef inquiet, une idée jamais dite.","ru":"Найди недоразумение, возникшее из-за молчания: непереданное указание, встревоженный командир, так и не высказанная мысль."},"safety":{"fr":"Tu observes sans désigner de responsable.","ru":"Наблюдай и не ищи среди товарищей виноватых."},"success":{"fr":"Un cas noté, avec ce qu'une phrase aurait évité.","ru":"Записан случай и то, чего помогла бы избежать одна фраза."}},
+    {"id":"a04-try-5","level":"try","durationMin":5,"targets":[{"axis":"DIS","when":"high"},{"axis":"MAI","when":"high"},{"axis":"HIE","when":"any"}],"title":{"fr":"Dire l'utile à voix haute","ru":"Сказать полезное вслух"},"context":{"fr":"Une réunion ou un cours où tu as d'habitude une idée que tu gardes.","ru":"Собрание или занятие, где у тебя обычно есть мысль, которую ты держишь при себе."},"steps":{"fr":"Dis au moins une chose utile que tu aurais tue, en une ou deux phrases.","ru":"Скажи хотя бы одну полезную вещь, о которой промолчал бы, в одной-двух фразах."},"safety":{"fr":"Une idée sur le travail, jamais une critique d'une personne.","ru":"Мысль по делу, а не критика кого-либо из людей."},"success":{"fr":"Ta phrase a été entendue et prise en compte.","ru":"Твою фразу услышали и приняли во внимание."}},
+    {"id":"a04-own-5","level":"own","durationMin":5,"targets":[{"axis":"DIS","when":"high"},{"axis":"MAI","when":"high"},{"axis":"DEF","when":"high"}],"title":{"fr":"Prendre la parole le premier","ru":"Взять слово первым"},"context":{"fr":"Le chef demande un volontaire pour présenter le travail du groupe.","ru":"Командир просит добровольца представить работу группы."},"steps":{"fr":"Porte-toi volontaire et présente le travail en une minute, clairement, puis réponds aux questions.","ru":"Вызовись сам и примерно за минуту чётко представь работу группы, а затем ответь на вопросы."},"safety":{"fr":"Tu présentes le travail commun, en citant l'équipe.","ru":"Ты представляешь общую работу и называешь команду."},"success":{"fr":"Présentation faite en une minute environ, sans perdre le fil.","ru":"Выступление уложилось примерно в минуту, без сбоев."}}
+  ],
+  "bilan": {
+    "estimatedMin": 6,
+    "items": [
+      {
+        "id": "b04-1", "type": "choice", "context": "superieur",
+        "prompt": { "fr": "Le capitaine te demande ce que tu penses de la nouvelle organisation de l'étude du soir. Tu la trouves mauvaise.", "ru": "Капитан спрашивает, что ты думаешь о новом порядке вечерней самоподготовки. Тебе он кажется неудачным." },
+        "options": [
+          { "id": "a", "text": { "fr": "J'explique en détail tous ses défauts.", "ru": "Подробно перечисляю все недостатки." },
+            "weights": { "DIS": -2, "MAI": -1, "HIE": -1 },
+            "feedback": { "fr": "Une liste de défauts sonne comme un réquisitoire.", "ru": "Перечень недостатков звучит как обвинительная речь." } },
+          { "id": "b", "text": { "fr": "Un point précis et une proposition, en deux phrases.", "ru": "Один конкретный пункт и одно предложение — в двух фразах." },
+            "weights": { "DIS": 2, "HIE": 3, "MAI": 1 },
+            "feedback": { "fr": "Bref, utile, et ta parole garde son poids.", "ru": "Коротко, полезно, и твои слова сохраняют вес." } },
+          { "id": "c", "text": { "fr": "« Je n'ai pas d'avis, mon capitaine. »", "ru": "«У меня нет мнения, товарищ капитан»." },
+            "weights": { "HIE": -2, "DIS": 1 },
+            "feedback": { "fr": "Il te l'a demandé : le silence ici paraît fuyant.", "ru": "Он же спросил: здесь молчание выглядит уклончиво." } }
+        ]
+      },
+      {
+        "id": "b04-2", "type": "choice", "context": "section", "timeLimitSec": 10,
+        "prompt": { "fr": "Au rassemblement, un camarade murmure une moquerie sur l'adjudant et te regarde pour que tu en rajoutes.", "ru": "На построении товарищ шёпотом насмехается над старшиной и смотрит на тебя, чтобы ты подхватил." },
+        "timeoutWeights": { "DIS": 1 },
+        "options": [
+          { "id": "a", "text": { "fr": "J'ajoute une pique.", "ru": "Добавляю свою колкость." },
+            "weights": { "MAI": -2, "DIS": -2 },
+            "feedback": { "fr": "Ce genre de mot finit toujours par arriver à l'adjudant.", "ru": "Такие слова рано или поздно доходят до старшины." } },
+          { "id": "b", "text": { "fr": "Je reste impassible.", "ru": "Остаюсь невозмутимым." },
+            "weights": { "MAI": 2, "DIS": 2 },
+            "feedback": { "fr": "Rien à répéter, rien à te reprocher.", "ru": "Нечего пересказать, не в чем упрекнуть." } },
+          { "id": "c", "text": { "fr": "Je ris discrètement.", "ru": "Тихонько смеюсь." },
+            "weights": { "MAI": -1, "DIS": 0 },
+            "feedback": { "fr": "Un rire est déjà une réponse.", "ru": "Смех — это уже ответ." } }
+        ]
+      },
+      {
+        "id": "b04-3", "type": "branching", "context": "equipe",
+        "start": "n1",
+        "nodes": {
+          "n1": {
+            "prompt": { "fr": "Préparation d'un exposé de groupe. Deux camarades monopolisent la parole et se contredisent.", "ru": "Подготовка группового доклада. Двое товарищей не дают никому слова сказать и спорят между собой." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je donne tout de suite mon avis complet.", "ru": "Сразу высказываю своё мнение целиком." },
+                "weights": { "DIS": -2 }, "next": "n2a",
+                "feedback": { "fr": "Tu entres dans la mêlée au lieu de la dominer.", "ru": "Ты вступаешь в перепалку, вместо того чтобы стоять над ней." } },
+              { "id": "b", "text": { "fr": "J'écoute, puis je propose une synthèse courte à la fin.", "ru": "Слушаю, а в конце предлагаю короткий итог." },
+                "weights": { "DIS": 2, "MAI": 2 },
+                "feedback": { "fr": "Le dernier mot, bref, devient la décision.", "ru": "Последнее короткое слово становится решением." } },
+              { "id": "c", "text": { "fr": "Je ne dis rien du tout.", "ru": "Вообще ничего не говорю." },
+                "weights": { "DIS": 1, "HIE": -1 }, "next": "n2c",
+                "feedback": { "fr": "Prudent, mais le travail n'avance pas.", "ru": "Осторожно, но работа так и стоит." } }
+            ]
+          },
+          "n2a": {
+            "prompt": { "fr": "Ton avis déclenche une troisième dispute.", "ru": "Твоё мнение разжигает третий спор." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je continue d'argumenter.", "ru": "Продолжаю спорить." },
+                "weights": { "MAI": -2, "DIS": -1 },
+                "feedback": { "fr": "Plus tu parles, moins tu pèses.", "ru": "Чем больше говоришь, тем меньше весишь." } },
+              { "id": "b", "text": { "fr": "Je m'arrête et propose de trancher demain.", "ru": "Останавливаюсь и предлагаю решить завтра." },
+                "weights": { "MAI": 2, "DIS": 1 },
+                "feedback": { "fr": "Tu reprends de la hauteur.", "ru": "Ты снова поднимаешься над спором." } }
+            ]
+          },
+          "n2c": {
+            "prompt": { "fr": "À la fin, le chef de groupe te demande : « Et toi, tu en penses quoi ? »", "ru": "В конце командир группы спрашивает: «А ты что думаешь?»" },
+            "options": [
+              { "id": "a", "text": { "fr": "Une phrase claire.", "ru": "Одна ясная фраза." },
+                "weights": { "DIS": 2, "HIE": 2 },
+                "feedback": { "fr": "Ta phrase rare a du poids.", "ru": "Твоя редкая фраза весома." } },
+              { "id": "b", "text": { "fr": "« Je ne sais pas. »", "ru": "«Не знаю»." },
+                "weights": { "HIE": -2 },
+                "feedback": { "fr": "Le chef te sollicite : refuser de répondre l'agace.", "ru": "Командир обратился к тебе: отказ отвечать его раздражает." } }
+            ]
+          }
+        }
+      },
+      {
+        "id": "b04-4", "type": "spot", "context": "instructeur",
+        "prompt": { "fr": "Tu as donné une réponse correcte. L'instructeur te fixe et se tait, longtemps.", "ru": "Ты ответил правильно. Преподаватель смотрит на тебя и долго молчит." },
+        "weightsCorrect": { "DEF": 3, "MAI": 1 },
+        "weightsWrong": { "DEF": -2 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Son silence pousse à ajouter, puis à se contredire. Ta réponse suffisait.", "ru": "Молчание подталкивает добавить, а потом запутаться. Твоего ответа было достаточно." },
+            "feedback": { "fr": "Exact : tiens bon, attends sa question suivante.", "ru": "Верно: держись и жди следующего вопроса." } },
+          { "id": "b", "text": { "fr": "Ta réponse est fausse, il attend que tu la corriges.", "ru": "Ответ неверный, он ждёт, что ты исправишься." },
+            "feedback": { "fr": "Tu le crois parce que le silence t'inquiète : c'est le but.", "ru": "Тебе так кажется, потому что молчание тревожит. В этом и смысл." } },
+          { "id": "c", "text": { "fr": "Il n'a pas entendu.", "ru": "Он не расслышал." },
+            "feedback": { "fr": "Il te regarde : il a entendu.", "ru": "Он смотрит на тебя: он всё слышал." } }
+        ]
+      },
+      {
+        "id": "b04-5", "type": "rank", "context": "rumeurs",
+        "prompt": { "fr": "Le rédacteur du journal de l'école te demande ton opinion sur la vie des élèves étrangers. Classe les réponses, de la meilleure à la pire.", "ru": "Редактор газеты училища спрашивает твоё мнение о жизни иностранных курсантов. Расставь ответы от лучшего к худшему." },
+        "weights": { "DIS": 2, "MAI": 1 },
+        "idealOrder": ["a", "b", "c"],
+        "options": [
+          { "id": "a", "text": { "fr": "Deux idées vraies et positives, brèves.", "ru": "Две правдивые и добрые мысли, кратко." },
+            "feedback": { "fr": "Rien à déformer, rien à regretter.", "ru": "Нечего исказить, не о чем жалеть." } },
+          { "id": "b", "text": { "fr": "Une longue réponse nuancée, critiques comprises.", "ru": "Длинный взвешенный ответ, вместе с критикой." },
+            "feedback": { "fr": "Honnête, mais on n'en citera que la critique.", "ru": "Честно, но процитируют только критику." } },
+          { "id": "c", "text": { "fr": "Une plaisanterie sur les cadres.", "ru": "Шутка про своих командиров." },
+            "feedback": { "fr": "Imprimée, elle te suivra longtemps.", "ru": "Напечатанная, она будет преследовать тебя долго." } }
+        ]
+      },
+      {
+        "id": "b04-6", "type": "choice", "context": "international",
+        "prompt": { "fr": "Entre élèves de plusieurs pays, la discussion s'échauffe sur un conflit international. On te demande ton opinion.", "ru": "Среди курсантов из разных стран разгорается спор о международном конфликте. Тебя просят высказаться." },
+        "options": [
+          { "id": "a", "text": { "fr": "Je donne mon opinion tranchée.", "ru": "Высказываю резкое мнение." },
+            "weights": { "DIS": -2, "MAI": -1 },
+            "feedback": { "fr": "Tu te fais des adversaires pour une conversation de réfectoire.", "ru": "Ради разговора в столовой ты наживаешь противников." } },
+          { "id": "b", "text": { "fr": "« C'est complexe. Qu'en pensent les autres ? »", "ru": "«Это сложный вопрос. А что думают остальные?»" },
+            "weights": { "DIS": 2, "DEF": 1 },
+            "feedback": { "fr": "Tu écoutes, tu apprends, tu ne te découvres pas.", "ru": "Ты слушаешь, узнаёшь и не раскрываешься." } },
+          { "id": "c", "text": { "fr": "Je me lève et je quitte la table sans un mot.", "ru": "Молча встаю и ухожу из-за общего стола." },
+            "weights": { "DIS": 1, "MAI": 0 },
+            "feedback": { "fr": "Ce silence-là est une déclaration.", "ru": "Такое молчание — тоже заявление." } }
+        ]
+      },
+      {
+        "id": "b04-7", "type": "spot", "context": "superieur",
+        "prompt": { "fr": "Un élève très réservé répond « Rien à dire » quand le chef de section l'interroge sur son absence d'hier. Le chef devient soupçonneux.", "ru": "Очень сдержанный курсант на вопрос командира взвода о вчерашнем отсутствии отвечает: «Нечего сказать». Командир начинает подозревать." },
+        "weightsCorrect": { "HIE": 2, "DEF": 1 },
+        "weightsWrong": { "HIE": -2 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Face à un supérieur, le silence inquiète : il fallait rendre compte brièvement.", "ru": "Перед начальником молчание тревожит: надо было коротко доложить." },
+            "feedback": { "fr": "Oui : c'est l'« a contrario » de la loi.", "ru": "Да: это «обратная сторона» закона." } },
+          { "id": "b", "text": { "fr": "Son silence l'a rendu impressionnant.", "ru": "Молчание сделало его внушительным." },
+            "feedback": { "fr": "Pas face à son chef : il l'a rendu suspect.", "ru": "Не перед командиром: оно сделало его подозрительным." } },
+          { "id": "c", "text": { "fr": "Le chef est simplement trop curieux.", "ru": "Командир просто слишком любопытен." },
+            "feedback": { "fr": "C'est son rôle de savoir.", "ru": "Знать — его обязанность." } }
+        ]
+      }
+    ],
+    "selfAssessment": [
+      { "id": "s1", "axis": "DIS", "prompt": { "fr": "J'ai dit moins que d'habitude, sans que cela me nuise.", "ru": "Я говорил меньше обычного, и мне это не повредило." } },
+      { "id": "s2", "axis": "MAI", "prompt": { "fr": "J'ai retenu au moins une réplique que j'aurais regrettée.", "ru": "Я удержал хотя бы одну реплику, о которой пожалел бы." } },
+      { "id": "s3", "axis": "HIE", "prompt": { "fr": "Mes comptes rendus ont été courts et complets.", "ru": "Мои доклады были короткими и полными." } },
+      { "id": "s4", "axis": "DEF", "prompt": { "fr": "Je me suis rendu compte quand on cherchait à me faire parler.", "ru": "Я замечал, когда меня пытались разговорить и выведать лишнее." } }
+    ]
+  },
+  "review": {
+    "items": [
+      {
+        "id": "r04-1", "type": "spot", "context": "superieur",
+        "prompt": { "fr": "Ton interlocuteur se tait après chacune de tes réponses. Que fait-il ?", "ru": "Собеседник молчит после каждого твоего ответа. Что он делает?" },
+        "weightsCorrect": { "DEF": 2 }, "weightsWrong": { "DEF": -1 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Il te laisse combler le silence.", "ru": "Даёт тебе заполнить тишину." },
+            "feedback": { "fr": "Oui : réponds, puis attends.", "ru": "Да: ответь и жди." } },
+          { "id": "b", "text": { "fr": "Il s'ennuie.", "ru": "Ему скучно." },
+            "feedback": { "fr": "Ne parie pas là-dessus.", "ru": "На это не рассчитывай." } },
+          { "id": "c", "text": { "fr": "Il attend des excuses.", "ru": "Он ждёт извинений." },
+            "feedback": { "fr": "Rien ne l'indique.", "ru": "Ничто на это не указывает." } }
+        ]
+      },
+      {
+        "id": "r04-2", "type": "choice", "context": "internat",
+        "prompt": { "fr": "Une réplique ironique te vient. Que fais-tu ?", "ru": "На язык просится колкость. Что ты сделаешь?" },
+        "options": [
+          { "id": "a", "text": { "fr": "Je la garde pour moi.", "ru": "Оставлю её при себе." }, "weights": { "MAI": 2, "DIS": 1 },
+            "feedback": { "fr": "Les mots sortis ne reviennent pas.", "ru": "Сказанного уже никак не вернёшь." } },
+          { "id": "b", "text": { "fr": "Je la lance, avec le sourire.", "ru": "Выскажу её с улыбкой." }, "weights": { "MAI": -2 },
+            "feedback": { "fr": "Le sourire n'efface rien.", "ru": "Улыбка ничего не смягчает." } },
+          { "id": "c", "text": { "fr": "Je la note pour la placer plus tard.", "ru": "Запомню, чтобы вставить потом." }, "weights": { "MAI": -1, "DIS": 0 },
+            "feedback": { "fr": "Différée, elle reste une pique.", "ru": "И отложенная, она остаётся колкостью." } }
+        ]
+      },
+      {
+        "id": "r04-3", "type": "rank", "context": "consignes",
+        "prompt": { "fr": "Classe ces comptes rendus à un chef, du meilleur au pire.", "ru": "Расставь эти доклады командиру от лучшего к худшему." },
+        "weights": { "HIE": 2 },
+        "idealOrder": ["a", "b", "c"],
+        "options": [
+          { "id": "a", "text": { "fr": "Fait, situation, besoin : vingt secondes.", "ru": "Факт, обстановка, что требуется: двадцать секунд." }, "feedback": { "fr": "Le modèle.", "ru": "Образец." } },
+          { "id": "b", "text": { "fr": "Un long récit chronologique.", "ru": "Длинный рассказ по порядку." }, "feedback": { "fr": "Complet mais lourd.", "ru": "Полно, но тяжело." } },
+          { "id": "c", "text": { "fr": "Rien, sauf si on me demande.", "ru": "Ничего, пока не спросят." }, "feedback": { "fr": "Le silence inquiète le chef.", "ru": "Молчание тревожит командира." } }
+        ]
+      }
+    ]
+  },
+  "dilemma": {
+    "situation": {
+      "fr": "Un camarade a été blessé à l'entraînement par la négligence d'un autre élève, qui est ton ami. L'officier chargé de l'enquête te demande ce que tu as vu.",
+      "ru": "Товарищ получил травму на занятии по вине другого курсанта — твоего друга. Офицер, который проводит разбирательство, спрашивает, что ты видел."
+    },
+    "question": {
+      "fr": "En dire le moins possible pour protéger ton ami, ou dire tout ce que tu as vu ?",
+      "ru": "Сказать как можно меньше, чтобы защитить друга, или рассказать всё, что видел?"
+    },
+    "guidance": {
+      "fr": "La loi vise la parole superflue, pas la vérité due. Devant une enquête, tu dois les faits exacts et complets sur ce qu'on te demande. Ce que la loi t'apprend reste valable : pas de commentaire, pas de supposition, pas de jugement sur les personnes. Les faits oui, les opinions non. Ici, la loi et le devoir se rejoignent : dire tout ce qui est utile, et rien de plus.",
+      "ru": "Закон говорит о лишних словах, а не о правде, которую ты обязан сказать. При разбирательстве ты должен изложить точные и полные факты по заданным вопросам. Урок закона остаётся в силе: без комментариев, без догадок, без оценок людей. Факты — да, мнения — нет. Здесь закон и долг совпадают: сказать всё нужное и ничего сверх того."
+    }
+  },
+  "glossary": [
+    { "fr": "se taire", "ru": "молчать", "en": "to keep silent" },
+    { "fr": "laconique", "ru": "немногословный", "en": "laconic" },
+    { "fr": "tenir sa langue", "ru": "держать язык за зубами", "en": "to hold one's tongue" },
+    { "fr": "une pique, une remarque ironique", "ru": "колкость", "en": "a jibe" },
+    { "fr": "bavard", "ru": "болтливый", "en": "talkative" },
+    { "fr": "tirer les vers du nez", "ru": "выведать, разговорить", "en": "to worm information out of someone" },
+    { "fr": "« Je verrai. »", "ru": "«Посмотрим»", "en": "\"I shall see.\"" },
+    { "fr": "passer les consignes", "ru": "сдавать дежурство", "en": "to hand over the watch" },
+    { "fr": "rendre compte", "ru": "доложить", "en": "to report" }
+  ]
+}

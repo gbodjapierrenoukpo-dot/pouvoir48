@@ -1,0 +1,480 @@
+{
+  "$schema": "../../schema/law.schema.json",
+  "schemaVersion": 1,
+  "id": "law-03",
+  "number": 3,
+  "title": { "fr": "Dissimulez vos intentions", "ru": "Скрывайте свои намерения", "en": "Conceal Your Intentions" },
+  "ethics": {
+    "mode": "sensitive",
+    "note": {
+      "fr": "Le livre présente la dissimulation comme une arme générale : leurres, fausse sincérité, écrans de fumée. Les scénarios la traitent telle quelle. La pratique terrain s'exerce dans le jeu, le sport, l'exercice tactique, la préparation discrète de tes propres projets et la négociation réglementaire, jamais pour tromper un camarade ou un cadre sur des faits.",
+      "ru": "Книга подаёт скрытность как универсальное оружие: приманки, показная искренность, дымовые завесы. В ситуациях это разбирается как есть. Практика же идёт в игре, спорте, тактическом занятии, тихой подготовке своих планов и переговорах в рамках устава — но никогда не для того, чтобы обмануть товарища или командира в фактах."
+    }
+  },
+  "summary": {
+    "core": {
+      "fr": "Celui qui annonce son but donne à l'autre le temps de se défendre. La plupart des gens se livrent à livre ouvert : ils disent ce qu'ils veulent et ce qu'ils prévoient, par spontanéité ou parce qu'ils croient que la franchise attire la sympathie. Le stratège garde son vrai objectif caché. Il oriente l'attention vers un leurre, ou endort l'autre derrière une façade familière et banale, et ne se découvre que lorsqu'il est trop tard pour l'arrêter.",
+      "ru": "Кто объявляет свою цель, тот даёт другому время подготовить защиту. Большинство людей читаются как открытая книга: говорят, чего хотят и что задумали, — от простодушия или веря, что откровенность располагает. Стратег прячет настоящую цель. Он переключает внимание на приманку или усыпляет противника привычным и скучным фасадом, а раскрывается тогда, когда помешать ему уже поздно."
+    },
+    "transgressions": [
+      { "fr": "Dévoiler son intention au mauvais moment, par impatience : tout ce qui précédait apparaît soudain comme une manœuvre.", "ru": "Раскрыть намерение не вовремя, из нетерпения: всё, что было до этого, вдруг выглядит как манёвр." },
+      { "fr": "Annoncer ses projets à tout le monde, et donner ainsi aux rivaux le temps de s'organiser.", "ru": "Рассказывать о своих планах всем подряд и тем самым давать соперникам время подготовиться." },
+      { "fr": "Confondre franchise et force : la vérité brute blesse plus qu'elle ne sert, et rend prévisible.", "ru": "Путать откровенность с силой: голая правда больше ранит, чем помогает, и делает тебя предсказуемым." },
+      { "fr": "Faire du secret une obsession visible : celui qui cache tout à grand bruit éveille les soupçons.", "ru": "Превращать тайну в заметную одержимость: тот, кто шумно всё скрывает, вызывает подозрения." }
+    ],
+    "vigilance": [
+      { "fr": "Les leurres : un faux objectif, une cause défendue à l'inverse de ses convictions, un intérêt feint pour une chose sans valeur.", "ru": "Приманки: ложная цель, защита позиции, обратной своим убеждениям, показной интерес к ненужной вещи." },
+      { "fr": "La fausse sincérité : une petite confidence sans importance pour obtenir une vraie confiance en retour.", "ru": "Показная искренность: мелкое, ничего не стоящее признание ради настоящего доверия в ответ." },
+      { "fr": "Les écrans de fumée : visage impassible, geste noble, habitude répétée qui endort, fusion parfaite dans le groupe.", "ru": "Дымовые завесы: непроницаемое лицо, благородный жест, повторяющаяся привычка, которая усыпляет, полное слияние с группой." },
+      { "fr": "A contrario : avec une réputation établie de ruse, aucun écran ne tient. Mieux vaut alors l'assumer ouvertement que jouer les naïfs.", "ru": "Обратная сторона: если ты уже известен как хитрец, никакая завеса не сработает. Тогда лучше открыто это признать, чем изображать простака." }
+    ]
+  },
+  "apply": {
+    "fr": "Ne révèle jamais le but réel de tes actes. Plutôt que de te taire, ce qui rend suspect, parle volontiers de tes projets, mais pas des vrais. Dirige l'attention vers un appât. Cache tes préparatifs derrière une façade ordinaire : un visage neutre, une routine rassurante, une parfaite intégration au groupe. Ne te découvre que lorsque le coup est joué.",
+    "ru": "Никогда не раскрывай настоящую цель своих поступков. Вместо молчания, которое вызывает подозрение, охотно говори о своих планах — только не о настоящих. Направляй внимание на приманку. Прячь подготовку за обычным фасадом: спокойное лицо, привычный распорядок, полное слияние с коллективом. Раскрывайся, только когда дело сделано."
+  },
+  "defend": {
+    "fr": "Quand quelqu'un attire ton regard avec insistance sur un objectif, demande-toi ce que tu ne regardes plus. Méfie-toi de la confidence offerte sans raison, de l'amabilité soudaine d'un rival, de l'habitude trop régulière qui t'endort. Juge les actes, pas le ton sincère. Le paranoïaque est souvent le plus facile à duper : on gagne sa confiance sur un point pour frapper ailleurs.",
+    "ru": "Когда кто-то настойчиво приковывает твой взгляд к одной цели, спроси себя, куда ты перестал смотреть. Остерегайся откровенности без повода, внезапной любезности соперника, слишком ровной привычки, которая усыпляет. Суди по делам, а не по искреннему тону. Подозрительного обмануть часто проще всего: завоёвывают его доверие в одном, чтобы ударить в другом."
+  },
+  "axes": [
+    { "id": "DIS", "label": { "fr": "Garder ses plans pour soi", "ru": "Держать планы при себе" },
+      "low": { "fr": "Tu annonces tes plans trop tôt.", "ru": "Ты слишком рано объявляешь свои планы." },
+      "high": { "fr": "Ton goût du secret finit par se voir.", "ru": "Твоя скрытность становится заметной." },
+      "target": [60, 88] },
+    { "id": "STR", "label": { "fr": "Préparer derrière un écran", "ru": "Готовить за завесой" },
+      "low": { "fr": "Tu vas droit au but, et l'autre te voit venir.", "ru": "Ты идёшь напрямик, и тебя видно издалека." },
+      "high": { "fr": "Tu complexifies tout, même sans adversaire.", "ru": "Ты всё усложняешь, даже когда соперника нет." },
+      "target": [55, 90] },
+    { "id": "DEF", "label": { "fr": "Détecter leurres et écrans de fumée", "ru": "Распознавать приманки и завесы" },
+      "low": { "fr": "Les diversions fonctionnent sur toi.", "ru": "Отвлекающие манёвры на тебя действуют." },
+      "high": { "fr": "Tu vois des pièges dans chaque geste.", "ru": "Ты видишь ловушку в каждом жесте." },
+      "target": [55, 95] },
+    { "id": "REP", "label": { "fr": "Rester crédible", "ru": "Оставаться правдоподобным" },
+      "low": { "fr": "On commence à te prendre pour un intrigant.", "ru": "Тебя начинают считать интриганом." },
+      "high": { "fr": "Tu sacrifies tout avantage à ton image.", "ru": "Ты жертвуешь любым преимуществом ради образа." },
+      "target": [55, 92] }
+  ],
+  "diagnostic": {
+    "estimatedMin": 6,
+    "items": [
+      {
+        "id": "d03-1", "type": "choice", "context": "promotions",
+        "prompt": { "fr": "Veille du match de football entre promotions. Ton équipe a préparé une attaque par l'aile gauche. Au dîner, un joueur adverse te lance : « Alors, vous jouez comment demain ? »", "ru": "Вечер перед футбольным матчем между курсами. Твоя команда подготовила атаку по левому флангу. За ужином игрок соперников спрашивает: «Ну, как завтра играть будете?»" },
+        "options": [
+          { "id": "a", "text": { "fr": "Je lui explique en gros : ce n'est que du sport.", "ru": "В общих чертах объясню: это всего лишь спорт." },
+            "weights": { "DIS": -3, "STR": -2 },
+            "feedback": { "fr": "Tu viens de lui donner une nuit pour préparer sa défense.", "ru": "Ты только что дал ему целую ночь на подготовку защиты." } },
+          { "id": "b", "text": { "fr": "« Comme d'habitude, par le centre. »", "ru": "«Как обычно, через центр»." },
+            "weights": { "DIS": 2, "STR": 3, "REP": 0 },
+            "feedback": { "fr": "Un leurre classique : son attention part au centre, ton attaque passera à gauche.", "ru": "Классическая приманка: его внимание уйдёт в центр, а атака пойдёт слева." } },
+          { "id": "c", "text": { "fr": "« On verra bien demain. »", "ru": "«Завтра увидишь»." },
+            "weights": { "DIS": 2, "STR": 1, "REP": 1 },
+            "feedback": { "fr": "Sûr, mais un mystère affiché l'incite à chercher. Le leurre est plus fort.", "ru": "Надёжно, но показная загадка заставляет его искать. Приманка сильнее." } }
+        ]
+      },
+      {
+        "id": "d03-2", "type": "choice", "context": "internat", "timeLimitSec": 12,
+        "prompt": { "fr": "Tu révises l'anglais tard le soir pour un stage d'échange très demandé, sans l'avoir dit à personne. Ton voisin de chambrée : « Pourquoi tu bosses l'anglais comme ça ? »", "ru": "Ты по вечерам учишь английский к очень желанной стажировке по обмену и никому об этом не говорил. Сосед по комнате: «Чего ты так налёг на английский?»" },
+        "timeoutWeights": { "DIS": -1, "STR": -1 },
+        "options": [
+          { "id": "a", "text": { "fr": "« Je prépare le dossier du stage d'échange. »", "ru": "«Готовлю документы на стажировку по обмену»." },
+            "weights": { "DIS": -3, "STR": -2 },
+            "feedback": { "fr": "Demain, la moitié de la promo le saura, et les candidats aussi.", "ru": "Завтра об этом узнает пол-курса, а с ними и другие кандидаты." } },
+          { "id": "b", "text": { "fr": "« Pour comprendre les séries sans sous-titres. »", "ru": "«Хочу смотреть сериалы без субтитров»." },
+            "weights": { "DIS": 2, "STR": 2 },
+            "feedback": { "fr": "Un écran banal et crédible : la conversation s'arrête là.", "ru": "Обычная правдоподобная завеса: разговор на этом заканчивается." } },
+          { "id": "c", "text": { "fr": "« Pour rien. Laisse tomber. »", "ru": "«Да так. Не бери в голову»." },
+            "weights": { "DIS": 1, "STR": 0, "REP": -1 },
+            "feedback": { "fr": "Le refus de répondre attire la curiosité au lieu de l'éteindre.", "ru": "Отказ отвечать не гасит любопытство, а подогревает его." } }
+        ]
+      },
+      {
+        "id": "d03-3", "type": "branching", "context": "commandement",
+        "start": "n1",
+        "nodes": {
+          "n1": {
+            "prompt": { "fr": "Tu veux obtenir pour ta section le créneau du gymnase du samedi matin, le plus demandé. Le chef d'une autre section tient le planning.", "ru": "Ты хочешь получить для своего взвода спортзал в субботу утром — самое желанное время. График ведёт командир другого взвода." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je lui dis franchement que je veux le samedi matin.", "ru": "Прямо говорю, что мне нужна суббота утром." },
+                "weights": { "DIS": -2, "STR": -2 }, "next": "n2a",
+                "feedback": { "fr": "Il connaît maintenant ta priorité, et son prix va monter.", "ru": "Теперь он знает твой приоритет, и цена вырастет." } },
+              { "id": "b", "text": { "fr": "Je demande d'abord le dimanche, puis j'accepte « à contrecœur » le samedi.", "ru": "Сначала прошу воскресенье, потом «нехотя» соглашаюсь на субботу." },
+                "weights": { "DIS": 2, "STR": 3 }, "next": "n2b",
+                "feedback": { "fr": "Un faux objet de désir : il croit te faire une concession.", "ru": "Ложный объект желания: он думает, что идёт тебе навстречу." } },
+              { "id": "c", "text": { "fr": "Je le laisse d'abord exposer ses propres besoins.", "ru": "Сначала даю ему изложить свои потребности." },
+                "weights": { "DIS": 2, "STR": 1, "REP": 1 },
+                "feedback": { "fr": "Tu gardes ta carte et tu apprends la sienne. Solide.", "ru": "Ты держишь свою карту и узнаёшь его. Надёжно." } }
+            ]
+          },
+          "n2a": {
+            "prompt": { "fr": "« Le samedi matin ? Tout le monde le veut. Il faudra me céder tes deux tours de corvée du dimanche. »", "ru": "«Суббота утром? Её все хотят. Придётся отдать мне два твоих воскресных наряда»." },
+            "options": [
+              { "id": "a", "text": { "fr": "J'accepte : je n'ai plus de marge.", "ru": "Соглашаюсь: торговаться уже не из чего." },
+                "weights": { "STR": -1, "DIS": 0 },
+                "feedback": { "fr": "Tu paies le prix de ta franchise.", "ru": "Ты платишь цену за свою откровенность." } },
+              { "id": "b", "text": { "fr": "« Finalement, le dimanche m'ira aussi. » Je laisse l'offre venir à moi.", "ru": "«Пожалуй, и воскресенье подойдёт». Пусть предложение придёт само." },
+                "weights": { "STR": 2, "DIS": 1 },
+                "feedback": { "fr": "Tu reprends la main en masquant après coup ta priorité.", "ru": "Ты возвращаешь инициативу, задним числом скрыв свой приоритет." } }
+            ]
+          },
+          "n2b": {
+            "prompt": { "fr": "Plus tard, un camarade bavard de ta section raconte que tu voulais le samedi depuis le début. Le chef de l'autre section te le fait remarquer.", "ru": "Позже болтливый товарищ из твоего взвода рассказывает, что ты с самого начала хотел субботу. Командир другого взвода тебе на это намекает." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je le reconnais en riant : « De bonne guerre, non ? »", "ru": "Признаю со смехом: «Честная игра, разве нет?»" },
+                "weights": { "REP": 2, "STR": 1 },
+                "feedback": { "fr": "Assumer la ruse avec humour préserve ta crédibilité. C'est l'« a contrario » du livre.", "ru": "Признать хитрость с юмором — значит сохранить доверие. Это и есть «обратная сторона» из книги." } },
+              { "id": "b", "text": { "fr": "Je nie : « Il raconte n'importe quoi. »", "ru": "Отрицаю: «Он болтает что попало»." },
+                "weights": { "REP": -2, "STR": -1 },
+                "feedback": { "fr": "Nier une ruse éventée te fait passer pour un hypocrite.", "ru": "Отрицать раскрытую хитрость — значит прослыть лицемером." } }
+            ]
+          }
+        }
+      },
+      {
+        "id": "d03-4", "type": "spot", "context": "promotions",
+        "prompt": { "fr": "Un élève d'une autre promo, d'habitude distant, devient très amical. Il te confie « entre nous » une petite histoire sans importance sur sa promo, puis te demande comment ta section compte s'organiser pour l'exercice de nuit.", "ru": "Курсант с другого курса, обычно державшийся в стороне, вдруг становится очень приветливым. «Между нами» рассказывает пустяковую историю о своём курсе, а потом спрашивает, как твой взвод собирается действовать на ночном учении." },
+        "weightsCorrect": { "DEF": 3 },
+        "weightsWrong": { "DEF": -2 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Une fausse confidence : un appât sans valeur pour obtenir ta confiance et tes informations.", "ru": "Показное признание: пустая приманка, чтобы получить твоё доверие и сведения." },
+            "feedback": { "fr": "Exact. Sa confidence ne coûtait rien ; ta réponse, elle, vaudrait cher.", "ru": "Верно. Его признание ничего не стоило, а твой ответ стоил бы дорого." } },
+          { "id": "b", "text": { "fr": "Il cherche simplement à se faire un ami.", "ru": "Он просто искренне хочет с тобой подружиться." },
+            "feedback": { "fr": "Le moment de la question te donne la réponse : la veille de l'exercice.", "ru": "Время вопроса — накануне учения — говорит само за себя." } },
+          { "id": "c", "text": { "fr": "Il teste ta loyauté pour le compte des cadres.", "ru": "Он проверяет твою верность по заданию командиров." },
+            "feedback": { "fr": "Rien ne l'indique : c'est un rival qui récolte des renseignements.", "ru": "На это ничто не указывает: это соперник, собирающий сведения." } }
+        ]
+      },
+      {
+        "id": "d03-5", "type": "rank", "context": "equipe",
+        "prompt": { "fr": "Exercice sur carte (kriegspiel). Ton adversaire déploie ostensiblement ses forces au nord. Classe tes réactions, de la meilleure à la pire.", "ru": "Учение на карте (военная игра). Противник демонстративно разворачивает силы на севере. Расставь свои реакции от лучшей к худшей." },
+        "weights": { "DEF": 2, "STR": 2 },
+        "idealOrder": ["a", "b", "c"],
+        "options": [
+          { "id": "a", "text": { "fr": "Chercher d'abord ce qu'il ne montre pas, au sud et sur ses arrières.", "ru": "Сначала искать то, чего он не показывает: юг и тылы." },
+            "feedback": { "fr": "Ce qu'on montre avec insistance cache souvent l'essentiel.", "ru": "То, что настойчиво показывают, часто прикрывает главное." } },
+          { "id": "b", "text": { "fr": "Garder mes réserves au centre et attendre plus d'informations.", "ru": "Держать резерв в центре и ждать новых сведений." },
+            "feedback": { "fr": "Prudent : tu ne mords pas à l'appât, sans encore le déjouer.", "ru": "Осторожно: ты не клюёшь на приманку, но ещё не раскрыл её." } },
+          { "id": "c", "text": { "fr": "Renforcer le nord en masse.", "ru": "Массово усилить север." },
+            "feedback": { "fr": "Exactement la réaction qu'il attendait.", "ru": "Именно такой реакции он от тебя и ждал." } }
+        ]
+      },
+      {
+        "id": "d03-6", "type": "choice", "context": "superieur",
+        "prompt": { "fr": "Le chef de cours annonce qu'un élève sera nommé chef de groupe pour le stage terrain. Tu veux ce poste. Ton principal rival aussi, et il est populaire.", "ru": "Начальник курса объявляет, что на полевую стажировку назначат командира отделения из курсантов. Ты хочешь эту должность. Твой главный соперник тоже, и он популярен." },
+        "options": [
+          { "id": "a", "text": { "fr": "Je fais savoir dès maintenant que je suis candidat.", "ru": "С самого начала даю понять, что выдвигаюсь." },
+            "weights": { "DIS": -3, "STR": -2 },
+            "feedback": { "fr": "Ton rival a désormais des semaines pour mobiliser contre toi.", "ru": "У соперника теперь есть недели, чтобы сплотить людей против тебя." } },
+          { "id": "b", "text": { "fr": "Je prépare mon dossier sans un mot jusqu'au jour des candidatures.", "ru": "Молча готовлю все документы до самого дня подачи заявок." },
+            "weights": { "DIS": 3, "STR": 2, "REP": 1 },
+            "feedback": { "fr": "Il découvrira ta candidature quand il sera trop tard pour s'organiser.", "ru": "Он узнает о твоей кандидатуре, когда готовиться будет уже поздно." } },
+          { "id": "c", "text": { "fr": "Je dis à tout le monde que ce poste ne m'intéresse pas, et je le prépare.", "ru": "Всем говорю, что эта должность меня не интересует, а сам готовлюсь." },
+            "weights": { "DIS": 2, "STR": 2, "REP": -1 },
+            "feedback": { "fr": "Efficace selon le livre, mais risqué : si on te démasque, ta parole perdra de sa valeur.", "ru": "По книге действенно, но рискованно: если раскроют, твоё слово обесценится." } }
+        ]
+      },
+      {
+        "id": "d03-7", "type": "spot", "context": "internat",
+        "prompt": { "fr": "Un élève connu de toute la chambrée pour ses combines jure, la main sur le cœur, qu'il n'a « aucune arrière-pensée » en te proposant d'échanger ton tour de garde. Pourquoi personne ne le croit-il ?", "ru": "Курсант, известный всей казарме своими махинациями, клянётся, что «без всякой задней мысли» предлагает поменяться нарядами. Почему ему никто не верит?" },
+        "weightsCorrect": { "REP": 2, "DEF": 2 },
+        "weightsWrong": { "REP": -1, "DEF": -1 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Avec sa réputation, toute sincérité affichée paraît suspecte : plus il insiste, plus il semble hypocrite.", "ru": "При его репутации любая показная искренность подозрительна: чем больше он клянётся, тем лицемернее выглядит." },
+            "feedback": { "fr": "Exact : c'est l'« a contrario » de la loi. La ruse ne fonctionne que si on n'en a pas la réputation.", "ru": "Верно: это «обратная сторона» закона. Хитрость работает, только пока ты не прослыл хитрецом." } },
+          { "id": "b", "text": { "fr": "Parce qu'il force trop le ton.", "ru": "Потому что он слишком нажимает голосом." },
+            "feedback": { "fr": "Le ton aggrave les choses, mais le vrai problème est sa réputation.", "ru": "Тон усугубляет дело, но главная беда — его репутация." } },
+          { "id": "c", "text": { "fr": "Parce que la chambrée est jalouse de lui.", "ru": "Потому что казарма ему завидует." },
+            "feedback": { "fr": "Rien ne l'indique.", "ru": "Ничто на это не указывает." } }
+        ]
+      }
+    ]
+  },
+  "actions": [
+    { "id": "a03-obs-1", "level": "observe", "durationMin": 10, "targets": [{ "axis": "DEF", "when": "low" }],
+      "title": { "fr": "Chasser le leurre", "ru": "Найти приманку" },
+      "context": { "fr": "Vie de section, échanges de services, négociations de chambrée sur 24 h.", "ru": "Жизнь взвода, обмен услугами, казарменные договорённости — в течение суток." },
+      "steps": { "fr": "Repère une situation où quelqu'un met en avant un objectif qui en cache un autre. Note les deux : « objet affiché » et « objet réel ».", "ru": "Найди ситуацию, где кто-то выставляет вперёд одну цель, скрывая другую. Запиши обе: «показная цель» и «настоящая цель»." },
+      "safety": { "fr": "Tu observes seulement : tu n'accuses personne et ne démasques personne en public.", "ru": "Только наблюдай: никого не обвиняй и никого публично не разоблачай." },
+      "success": { "fr": "Un cas noté, avec les deux objets et l'indice qui t'a mis la puce à l'oreille.", "ru": "Записан один случай: обе цели и признак, который тебя насторожил." } },
+    { "id": "a03-obs-2", "level": "observe", "durationMin": 5, "targets": [{ "axis": "DIS", "when": "low" }],
+      "title": { "fr": "L'inventaire des fuites", "ru": "Учёт утечек" },
+      "context": { "fr": "Le soir, avant l'extinction des feux.", "ru": "Вечером, незадолго до отбоя в казарме." },
+      "steps": { "fr": "Note tout ce que tu as révélé aujourd'hui de tes projets : notes, permissions, candidatures, objectifs sportifs, et à qui.", "ru": "Запиши всё, что ты сегодня рассказал о своих планах — оценки, увольнения, заявки, спортивные цели, — и кому." },
+      "safety": { "fr": "Carnet personnel, sans aucune remarque sur la vie privée des autres.", "ru": "Личный блокнот, без пометок о чужой частной жизни." },
+      "success": { "fr": "La liste, et une information que tu aurais dû garder.", "ru": "Готов список и отмечена одна вещь, которую стоило оставить при себе." } },
+    { "id": "a03-obs-3", "level": "observe", "durationMin": 10, "targets": [{ "axis": "STR", "when": "low" }, { "axis": "DEF", "when": "any" }],
+      "title": { "fr": "Lire un visage de joueur de poker", "ru": "Читать лицо игрока в покер" },
+      "context": { "fr": "Un briefing, un conseil de classe ou une négociation entre élèves.", "ru": "Инструктаж, разбор успеваемости или переговоры между курсантами." },
+      "steps": { "fr": "Choisis la personne la plus impassible de la salle. Note ce qu'elle ne montre pas, et ce que les autres révèlent autour d'elle.", "ru": "Выбери самого невозмутимого человека в помещении. Отметь, чего он не показывает и что вокруг него раскрывают другие." },
+      "safety": { "fr": "Observation discrète, sans fixer ni interroger la personne.", "ru": "Наблюдай незаметно, не пялься и ни о чём не расспрашивай." },
+      "success": { "fr": "Deux constats : ce que cachait son calme, et ce que les autres ont laissé voir.", "ru": "Два вывода: что скрывало его спокойствие и что выдали остальные." } },
+    { "id": "a03-obs-4", "level": "observe", "durationMin": 8, "targets": [{ "axis": "REP", "when": "low" }],
+      "title": { "fr": "Qui croit-on spontanément ?", "ru": "Кому верят сразу?" },
+      "context": { "fr": "Discussions de section, rumeurs, comptes rendus entre élèves.", "ru": "Разговоры во взводе, слухи, доклады между курсантами." },
+      "steps": { "fr": "Repère un camarade qu'on croit sur parole et un autre qu'on soupçonne d'office. Note ce qui fait la différence.", "ru": "Найди товарища, которому верят на слово, и того, кого подозревают заранее. Запиши, в чём разница." },
+      "safety": { "fr": "Pas de nom complet dans tes notes, aucun jugement répété à qui que ce soit.", "ru": "Никаких полных фамилий в записях, никаких оценок вслух." },
+      "success": { "fr": "Trois différences concrètes entre les deux.", "ru": "Три конкретных различия между ними." } },
+    { "id": "a03-obs-5", "level": "observe", "durationMin": 8, "targets": [{ "axis": "DIS", "when": "high" }, { "axis": "REP", "when": "any" }],
+      "title": { "fr": "Le prix du secret visible", "ru": "Цена заметной скрытности" },
+      "context": { "fr": "Observe un élève connu pour tout cacher.", "ru": "Понаблюдай за курсантом, который всё скрывает." },
+      "steps": { "fr": "Note comment le groupe parle de lui et ce qu'on lui prête : on lui invente souvent des intentions.", "ru": "Отметь, как о нём говорят и что ему приписывают: таким часто придумывают намерения." },
+      "safety": { "fr": "Tu écoutes, mais tu n'alimentes aucune rumeur.", "ru": "Ты слушаешь, но никакие слухи не подпитываешь." },
+      "success": { "fr": "Un exemple d'intention qu'on lui prête à cause de son secret.", "ru": "Один пример намерения, которое ему приписывают из-за скрытности." } },
+    { "id": "a03-try-1", "level": "try", "durationMin": 10, "targets": [{ "axis": "DIS", "when": "low" }],
+      "title": { "fr": "48 heures de silence sur un projet", "ru": "48 часов молчания о своей цели" },
+      "context": { "fr": "Un projet personnel : concours, candidature, stage, objectif sportif ou linguistique.", "ru": "Личная цель: конкурс, заявка, стажировка, спортивный или языковой рубеж." },
+      "steps": { "fr": "Avance chaque jour sur ce projet (10 min) sans en parler à personne. Si on te pose une question, donne une raison banale et vraie.", "ru": "Каждый день продвигайся к цели (10 минут), никому о ней не говоря. Если спросят, назови простую и правдивую причину." },
+      "safety": { "fr": "Tu ne caches jamais à ta hiérarchie ce que le règlement t'oblige à déclarer.", "ru": "Никогда не скрывай от командования того, о чём обязан доложить по уставу." },
+      "success": { "fr": "48 h sans en avoir parlé, et deux séances de travail réelles.", "ru": "48 часов без единого слова о цели и два настоящих занятия." } },
+    { "id": "a03-try-2", "level": "try", "durationMin": 15, "targets": [{ "axis": "STR", "when": "low" }],
+      "title": { "fr": "La feinte au jeu de guerre", "ru": "Обманный манёвр в военной игре" },
+      "context": { "fr": "Échecs, kriegspiel sur carte ou exercice tactique avec un camarade volontaire.", "ru": "Шахматы, военная игра на карте или тактическая задача с согласным товарищем." },
+      "steps": { "fr": "Annonce une intention fausse par tes premiers coups (diversion), puis frappe ailleurs. Note à quel moment il a mordu.", "ru": "Первыми ходами обозначь ложное намерение, а затем ударь в другом месте. Отметь, когда он клюнул." },
+      "safety": { "fr": "Seulement dans un jeu ou un exercice dont l'autre a accepté les règles.", "ru": "Только в игре или учении, правила которых соперник принял." },
+      "success": { "fr": "L'adversaire a réagi au leurre avant de voir ta vraie manœuvre.", "ru": "Соперник отреагировал на приманку раньше, чем увидел настоящий манёвр." } },
+    { "id": "a03-try-3", "level": "try", "durationMin": 5, "targets": [{ "axis": "DEF", "when": "low" }],
+      "title": { "fr": "Répondre à la fausse confidence", "ru": "Ответ на показную откровенность" },
+      "context": { "fr": "Quelqu'un te fait une « confidence » et enchaîne avec des questions.", "ru": "Кто-то делится «секретом» и сразу начинает расспрашивать." },
+      "steps": { "fr": "Reste aimable, réponds par des généralités et note ensuite ce qu'il cherchait vraiment.", "ru": "Оставайся приветливым, отвечай общими словами, а потом запиши, чего он на самом деле добивался." },
+      "safety": { "fr": "Aucune accusation, et tu restes poli.", "ru": "Никаких обвинений, держись вежливо." },
+      "success": { "fr": "Rien d'important livré, et son vrai objectif identifié.", "ru": "Ничего важного не выдано, а его истинная цель понятна." } },
+    { "id": "a03-try-4", "level": "try", "durationMin": 5, "targets": [{ "axis": "DIS", "when": "high" }, { "axis": "REP", "when": "any" }],
+      "title": { "fr": "Parler pour ne pas paraître secret", "ru": "Говорить, чтобы не казаться скрытным" },
+      "context": { "fr": "Tu passes pour un cachottier dans ta section.", "ru": "Во взводе тебя считают скрытным и замкнутым." },
+      "steps": { "fr": "Parle ouvertement d'un objectif réel mais secondaire (une lecture, un record sportif). Ce que tu partages occupe la curiosité.", "ru": "Открыто расскажи о настоящей, но второстепенной цели (книга, спортивный результат). Пусть любопытство займётся ею." },
+      "safety": { "fr": "Rien de faux sur un camarade ni sur le service.", "ru": "Ничего ложного ни о товарищах, ни о службе." },
+      "success": { "fr": "Une conversation détendue, et personne ne t'a questionné sur le reste.", "ru": "Непринуждённый разговор, и о другом тебя никто не расспрашивал." } },
+    { "id": "a03-own-1", "level": "own", "durationMin": 15, "targets": [{ "axis": "STR", "when": "low" }, { "axis": "DIS", "when": "any" }],
+      "title": { "fr": "La combinaison cachée", "ru": "Скрытая комбинация" },
+      "context": { "fr": "Un match ou une compétition entre sections (football, volley, course d'orientation).", "ru": "Матч или соревнование между взводами (футбол, волейбол, ориентирование)." },
+      "steps": { "fr": "Prépare avec ton équipe une combinaison que vous n'annoncez à personne. Montrez autre chose à l'échauffement, et déclenchez-la au moment voulu.", "ru": "Подготовьте с командой комбинацию, о которой никому не скажете. На разминке покажите другое, а в нужный момент проведите её." },
+      "safety": { "fr": "Règles du jeu et esprit sportif respectés, sans tricherie.", "ru": "Соблюдай правила и спортивный дух, никакого жульничества." },
+      "success": { "fr": "La combinaison a surpris l'adversaire au moins une fois.", "ru": "Комбинация хотя бы раз застала соперника врасплох." } },
+    { "id": "a03-own-2", "level": "own", "durationMin": 10, "targets": [{ "axis": "DIS", "when": "low" }],
+      "title": { "fr": "Négocier sans montrer sa carte", "ru": "Торговаться, не раскрывая карт" },
+      "context": { "fr": "Un échange autorisé : créneau de salle, ordre de passage, échange de tour validé par le responsable.", "ru": "Разрешённый обмен: время в зале, очерёдность, обмен нарядом с согласия ответственного." },
+      "steps": { "fr": "Laisse l'autre parler en premier. Évoque d'abord une option secondaire, puis accepte celle que tu voulais quand il te la propose.", "ru": "Дай другому высказаться первым. Сначала заговори о второстепенном варианте, а когда он предложит нужный тебе, соглашайся." },
+      "safety": { "fr": "Échange conforme au règlement et validé, sans aucun mensonge sur les faits.", "ru": "Обмен строго по уставу и с разрешения, без всякой лжи о фактах." },
+      "success": { "fr": "Tu obtiens ce que tu voulais sans avoir révélé ta priorité.", "ru": "Ты получил нужное, не раскрыв своего приоритета." } },
+    { "id": "a03-own-3", "level": "own", "durationMin": 5, "targets": [{ "axis": "DEF", "when": "low" }, { "axis": "REP", "when": "any" }],
+      "title": { "fr": "Nommer l'écran de fumée", "ru": "Назвать дымовую завесу" },
+      "context": { "fr": "Dans un jeu, une négociation ou un débat, tu sens que l'on t'endort par une routine ou une amabilité soudaine.", "ru": "В игре, переговорах или споре ты чувствуешь, что тебя усыпляют привычкой или внезапной любезностью." },
+      "steps": { "fr": "Dis-le calmement, sans agressivité (« On parle du créneau, mais le vrai sujet, c'est le dimanche ? »), et ramène l'échange au vrai sujet.", "ru": "Спокойно, без нападок, скажи об этом («Говорим о зале, но ведь речь на самом деле о воскресенье?») и верни разговор к сути." },
+      "safety": { "fr": "Pas d'humiliation : tu nommes la manœuvre, pas la personne.", "ru": "Без унижений: называй манёвр, а не человека." },
+      "success": { "fr": "La discussion revient au vrai enjeu.", "ru": "Разговор вернулся к настоящему вопросу." } },
+    { "id": "a03-own-4", "level": "own", "durationMin": 3, "targets": [{ "axis": "REP", "when": "low" }],
+      "title": { "fr": "L'honnête stratège", "ru": "Честный стратег" },
+      "context": { "fr": "On a percé à jour une de tes petites ruses de jeu ou de sport.", "ru": "Тебя раскусили на маленькой хитрости в игре или спорте." },
+      "steps": { "fr": "Reconnais-la ouvertement et avec humour plutôt que de nier.", "ru": "Признай её открыто и с юмором, а не отрицай." },
+      "safety": { "fr": "Uniquement pour une ruse de jeu. Une faute de service se signale selon le règlement.", "ru": "Только для игровой хитрости. О служебном проступке докладывают по уставу." },
+      "success": { "fr": "L'autre rit, et ta parole garde sa valeur.", "ru": "Собеседник смеётся, а твоё слово не обесценилось." } },
+    {"id":"a03-own-5","level":"own","durationMin":5,"targets":[{"axis":"STR","when":"high"},{"axis":"DIS","when":"high"}],"title":{"fr":"Aller droit au but sans rival","ru":"Идти прямо, когда нет соперника"},"context":{"fr":"Une tâche commune sans enjeu de rivalité : corvée, entraide, préparation de la chambre.","ru":"Общее дело без соперничества: уборка, взаимопомощь, подготовка комнаты к осмотру."},"steps":{"fr":"Annonce simplement ton plan à l'équipe en une minute, sans détour ni calcul. Observe le temps gagné.","ru":"Просто изложи свой план команде за минуту, без обходных путей и расчётов. Отметь, сколько времени сэкономили."},"safety":{"fr":"Seulement là où il n'y a ni rival ni compétition en jeu.","ru":"Только там, где нет ни соперника, ни состязания."},"success":{"fr":"L'équipe est alignée en moins d'une minute.","ru":"Команда поняла задачу меньше чем за минуту."}}
+  ],
+  "bilan": {
+    "estimatedMin": 6,
+    "items": [
+      {
+        "id": "b03-1", "type": "choice", "context": "equipe",
+        "prompt": { "fr": "Course d'orientation de nuit entre sections. Les observateurs de l'équipe adverse suivent ton groupe de loin.", "ru": "Ночное ориентирование между взводами. Наблюдатели команды соперников издалека следят за твоей группой." },
+        "options": [
+          { "id": "a", "text": { "fr": "Je pars droit vers la balise.", "ru": "Иду прямо к контрольному пункту." },
+            "weights": { "STR": -2, "DIS": -1 },
+            "feedback": { "fr": "Tu leur montres le chemin.", "ru": "Ты показываешь им дорогу." } },
+          { "id": "b", "text": { "fr": "Je pars dans une fausse direction, puis je bifurque à couvert.", "ru": "Ухожу в ложном направлении, а под прикрытием сворачиваю." },
+            "weights": { "STR": 3, "DIS": 2 },
+            "feedback": { "fr": "Une diversion propre : ils suivent le leurre.", "ru": "Чистый отвлекающий манёвр: они идут за приманкой." } },
+          { "id": "c", "text": { "fr": "J'attends qu'ils se lassent.", "ru": "Жду, пока им надоест." },
+            "weights": { "STR": 1, "DIS": 1 },
+            "feedback": { "fr": "Tu ne leur donnes rien, mais tu perds du temps.", "ru": "Ты ничего им не даёшь, но теряешь время." } }
+        ]
+      },
+      {
+        "id": "b03-2", "type": "choice", "context": "instructeur", "timeLimitSec": 12,
+        "prompt": { "fr": "En cours, l'instructeur te demande devant tous quelle spécialité tu choisiras l'an prochain. Tu hésites encore, et ton rival écoute.", "ru": "На занятии преподаватель при всех спрашивает, какую специальность ты выберешь в следующем году. Ты ещё колеблешься, а соперник слушает." },
+        "timeoutWeights": { "STR": -1 },
+        "options": [
+          { "id": "a", "text": { "fr": "Je détaille honnêtement mes deux options.", "ru": "Честно рассказываю о двух своих вариантах." },
+            "weights": { "DIS": -2, "STR": -1 },
+            "feedback": { "fr": "Ton rival sait maintenant où il peut te concurrencer.", "ru": "Теперь соперник знает, где с тобой можно потягаться." } },
+          { "id": "b", "text": { "fr": "« J'y réfléchis encore, mon capitaine. »", "ru": "«Ещё думаю, товарищ капитан»." },
+            "weights": { "DIS": 2, "REP": 1, "STR": 1 },
+            "feedback": { "fr": "Vrai, sobre, et rien de livré.", "ru": "Правда, коротко, и ничего не выдано." } },
+          { "id": "c", "text": { "fr": "J'annonce une autre spécialité pour égarer mon rival.", "ru": "Называю другую специальность, чтобы сбить соперника с толку." },
+            "weights": { "DIS": 1, "REP": -2 },
+            "feedback": { "fr": "Un leurre servi à un instructeur : s'il l'apprend, ta crédibilité en souffrira.", "ru": "Приманка, поданная преподавателю: если он узнает, пострадает твоё доверие." } }
+        ]
+      },
+      {
+        "id": "b03-3", "type": "branching", "context": "rumeurs",
+        "start": "n1",
+        "nodes": {
+          "n1": {
+            "prompt": { "fr": "Un camarade te demande pourquoi tu as rendez-vous demain avec le chef de cours. Tu vas demander une autorisation de stage que d'autres convoitent.", "ru": "Товарищ спрашивает, зачем ты завтра идёшь к начальнику курса. Ты собираешься просить разрешение на стажировку, которую хотят и другие." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je lui dis la vérité.", "ru": "Говорю правду." },
+                "weights": { "DIS": -2 }, "next": "n2",
+                "feedback": { "fr": "L'information est partie.", "ru": "Информация ушла." } },
+              { "id": "b", "text": { "fr": "« Une formalité administrative. »", "ru": "«Бумажная формальность»." },
+                "weights": { "DIS": 2, "STR": 1 },
+                "feedback": { "fr": "Un écran gris et ennuyeux : parfait, personne ne creuse.", "ru": "Серая скучная завеса — идеально: никто не копает." } },
+              { "id": "c", "text": { "fr": "« Ça ne te regarde pas. »", "ru": "«Не твоё дело»." },
+                "weights": { "DIS": 1, "REP": -2 }, "next": "n3",
+                "feedback": { "fr": "Tu caches, mais de façon voyante.", "ru": "Ты скрываешь, но слишком заметно." } }
+            ]
+          },
+          "n2": {
+            "prompt": { "fr": "Le soir, toute la promo est au courant et ton rival dépose aussi une demande.", "ru": "К вечеру знает весь курс, и соперник тоже подаёт заявку." },
+            "options": [
+              { "id": "a", "text": { "fr": "J'accepte et je retiens la leçon.", "ru": "Принимаю это и делаю вывод." },
+                "weights": { "DIS": 2 },
+                "feedback": { "fr": "La leçon coûte cher, mais elle reste.", "ru": "Урок дорогой, зато запомнится." } },
+              { "id": "b", "text": { "fr": "Je reproche publiquement au camarade d'avoir parlé.", "ru": "Публично упрекаю товарища в болтливости." },
+                "weights": { "REP": -2, "DIS": -1 },
+                "feedback": { "fr": "Tu ajoutes une querelle à la fuite, et la faute première était la tienne.", "ru": "К утечке ты добавляешь ссору, а первым проговорился ты сам." } }
+            ]
+          },
+          "n3": {
+            "prompt": { "fr": "Ton refus sec intrigue la chambrée : on spécule sur ton rendez-vous.", "ru": "Твой резкий отказ заинтриговал всю комнату: строят догадки о твоей встрече." },
+            "options": [
+              { "id": "a", "text": { "fr": "Je donne finalement une explication banale.", "ru": "В конце концов даю будничное объяснение." },
+                "weights": { "DIS": 1, "REP": 1 },
+                "feedback": { "fr": "Tu éteins la curiosité que tu avais allumée.", "ru": "Ты гасишь любопытство, которое сам и разжёг." } },
+              { "id": "b", "text": { "fr": "Je laisse planer le mystère.", "ru": "Сохраняю загадочность." },
+                "weights": { "DIS": 1, "REP": -1 },
+                "feedback": { "fr": "Le mystère attire les enquêteurs.", "ru": "Тайна притягивает любопытных." } }
+            ]
+          }
+        }
+      },
+      {
+        "id": "b03-4", "type": "spot", "context": "section",
+        "prompt": { "fr": "Deux fois de suite, le chef d'une section voisine t'a proposé un petit échange de créneau et a accepté ta contre-offre sans discuter. La troisième fois, il te demande beaucoup plus, sur un ton tout aussi détendu.", "ru": "Дважды подряд командир соседнего взвода предлагал тебе мелкий обмен временем и без споров принимал твоё встречное предложение. В третий раз он тем же лёгким тоном просит гораздо большего." },
+        "weightsCorrect": { "DEF": 3, "STR": 1 },
+        "weightsWrong": { "DEF": -2 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Le modèle : il a installé une habitude rassurante pour que tu baisses la garde.", "ru": "Шаблон: он выработал успокаивающую привычку, чтобы ты потерял бдительность." },
+            "feedback": { "fr": "Exact. Une suite régulière fait croire que la prochaine sera pareille.", "ru": "Верно. Ровная череда заставляет верить, что и следующий раз будет таким же." } },
+          { "id": "b", "text": { "fr": "Il est devenu plus raisonnable.", "ru": "Он просто стал сговорчивее, чем раньше." },
+            "feedback": { "fr": "C'est exactement ce qu'il veut te faire croire.", "ru": "Именно в это он и хочет заставить тебя поверить." } },
+          { "id": "c", "text": { "fr": "Il a un besoin urgent et sincère.", "ru": "У него срочная и искренняя нужда." },
+            "feedback": { "fr": "Peut-être, mais vérifie avant de céder : le ton détendu est l'écran.", "ru": "Может быть, но проверь, прежде чем уступать: лёгкий тон — это и есть завеса." } }
+        ]
+      },
+      {
+        "id": "b03-5", "type": "rank", "context": "promotions",
+        "prompt": { "fr": "Un élève d'une promo rivale vante soudain ton honnêteté et te raconte « tous » ses projets. Classe tes réactions, de la meilleure à la pire.", "ru": "Курсант с соперничающего курса вдруг хвалит твою честность и рассказывает тебе «все» свои планы. Расставь реакции от лучшей к худшей." },
+        "weights": { "DEF": 2, "DIS": 1 },
+        "idealOrder": ["a", "b", "c"],
+        "options": [
+          { "id": "a", "text": { "fr": "Rester aimable, écouter, ne rien livrer d'important, vérifier ses dires.", "ru": "Быть приветливым, слушать, ничего важного не выдавать, проверять его слова." },
+            "feedback": { "fr": "Tu profites de l'échange sans payer.", "ru": "Ты пользуешься разговором, ничего не платя." } },
+          { "id": "b", "text": { "fr": "Lui rendre la pareille avec des informations sans valeur.", "ru": "Отвечать тем же — сведениями без всякой ценности." },
+            "feedback": { "fr": "Habile, mais tu entres dans son jeu.", "ru": "Ловко, но ты включаешься в его игру." } },
+          { "id": "c", "text": { "fr": "Lui confier mes propres plans en retour, par politesse.", "ru": "Из вежливости в ответ рассказать свои планы." },
+            "feedback": { "fr": "C'est le but de sa manœuvre.", "ru": "Ради этого он всё и затеял." } }
+        ]
+      },
+      {
+        "id": "b03-6", "type": "choice", "context": "international",
+        "prompt": { "fr": "Des élèves d'un pays partenaire te demandent ton avis « franc » sur l'instructeur que vous partagez.", "ru": "Курсанты из страны-партнёра просят тебя «честно» сказать, что ты думаешь о вашем общем преподавателе." },
+        "options": [
+          { "id": "a", "text": { "fr": "Je leur donne mon avis brut, défauts compris.", "ru": "Выкладываю своё мнение как есть, вместе с недостатками." },
+            "weights": { "DIS": -2, "REP": -1 },
+            "feedback": { "fr": "La franchise brute circule vite et blesse. Elle te rend prévisible.", "ru": "Голая откровенность быстро расходится и ранит. И делает тебя предсказуемым." } },
+          { "id": "b", "text": { "fr": "Je dis des choses vraies et positives, et je garde le reste pour moi.", "ru": "Говорю правдивое и хорошее, а остальное оставляю при себе." },
+            "weights": { "DIS": 2, "STR": 1, "REP": 1 },
+            "feedback": { "fr": "Tu dis vrai sans tout dire : ton avis réel reste ta carte.", "ru": "Ты говоришь правду, но не всю: настоящее мнение остаётся твоей картой." } },
+          { "id": "c", "text": { "fr": "Je change de sujet.", "ru": "Перевожу разговор." },
+            "weights": { "DIS": 1, "REP": 0 },
+            "feedback": { "fr": "Prudent, mais un peu voyant.", "ru": "Осторожно, но немного заметно." } }
+        ]
+      },
+      {
+        "id": "b03-7", "type": "spot", "context": "equipe",
+        "prompt": { "fr": "Après plusieurs feintes réussies au kriegspiel, plus personne ne croit tes ouvertures. Que conseille le livre ?", "ru": "После нескольких удачных обманных манёвров в военной игре твоим первым ходам больше никто не верит. Что советует книга?" },
+        "weightsCorrect": { "REP": 2, "STR": 1 },
+        "weightsWrong": { "REP": -1 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Assumer ouvertement ta réputation de rusé : on l'accepte, et tu peux continuer.", "ru": "Открыто признать репутацию хитреца: её примут, и можно продолжать." },
+            "feedback": { "fr": "Oui : le « voyou honnête » désarme la méfiance.", "ru": "Да: «честный плут» обезоруживает недоверие." } },
+          { "id": "b", "text": { "fr": "Jurer que tu as changé.", "ru": "Клясться, что ты изменился." },
+            "feedback": { "fr": "Avec ta réputation, ce serment passera pour une ruse de plus.", "ru": "С твоей репутацией эта клятва сойдёт за очередную хитрость." } },
+          { "id": "c", "text": { "fr": "Arrêter complètement de feinter.", "ru": "Совсем перестать хитрить." },
+            "feedback": { "fr": "Ce n'est pas ce que dit le livre.", "ru": "Книга говорит не об этом." } }
+        ]
+      }
+    ],
+    "selfAssessment": [
+      { "id": "s1", "axis": "DIS", "prompt": { "fr": "J'ai gardé pour moi au moins un projet pendant ces deux jours.", "ru": "За эти два дня я хотя бы одну свою цель держал при себе." } },
+      { "id": "s2", "axis": "STR", "prompt": { "fr": "J'ai préparé quelque chose sans qu'on me voie venir.", "ru": "Я что-то подготовил так, что этого никто не заметил." } },
+      { "id": "s3", "axis": "DEF", "prompt": { "fr": "J'ai repéré au moins un leurre ou un écran de fumée autour de moi.", "ru": "Я заметил вокруг себя хотя бы одну приманку или завесу." } },
+      { "id": "s4", "axis": "REP", "prompt": { "fr": "On me croit toujours sur parole.", "ru": "Мне по-прежнему верят на слово." } }
+    ]
+  },
+  "review": {
+    "items": [
+      {
+        "id": "r03-1", "type": "spot", "context": "promotions",
+        "prompt": { "fr": "Un rival te montre avec insistance qu'il prépare l'épreuve de tir. Que dois-tu vérifier ?", "ru": "Соперник настойчиво показывает, что готовится к стрельбе. Что тебе стоит проверить?" },
+        "weightsCorrect": { "DEF": 2 }, "weightsWrong": { "DEF": -1 },
+        "options": [
+          { "id": "a", "correct": true, "text": { "fr": "Ce qu'il prépare vraiment pendant que tu regardes le tir.", "ru": "К чему он на самом деле готовится, пока ты смотришь на стрельбу." },
+            "feedback": { "fr": "Oui : cherche ce qu'on ne te montre pas.", "ru": "Да: ищи то, чего тебе не показывают." } },
+          { "id": "b", "text": { "fr": "Ton propre niveau au tir.", "ru": "Свой уровень в стрельбе." },
+            "feedback": { "fr": "C'est exactement là qu'il veut ton attention.", "ru": "Именно туда он и направляет твоё внимание." } },
+          { "id": "c", "text": { "fr": "Rien : il est transparent.", "ru": "Ничего: он открыт." },
+            "feedback": { "fr": "L'insistance est l'indice.", "ru": "Настойчивость и есть признак." } }
+        ]
+      },
+      {
+        "id": "r03-2", "type": "choice", "context": "internat",
+        "prompt": { "fr": "On te demande ce que tu prépares. Le livre conseille…", "ru": "Тебя спрашивают, к чему ты готовишься. Книга советует…" },
+        "options": [
+          { "id": "a", "text": { "fr": "De parler volontiers de projets, mais pas des vrais.", "ru": "Охотно говорить о планах, но не о настоящих." }, "weights": { "DIS": 2, "STR": 1 },
+            "feedback": { "fr": "Oui : le silence rend suspect, le leurre détourne.", "ru": "Да: молчание вызывает подозрение, приманка отвлекает." } },
+          { "id": "b", "text": { "fr": "De se taire ostensiblement.", "ru": "Демонстративно молчать." }, "weights": { "DIS": 1, "REP": -1 },
+            "feedback": { "fr": "Le secret visible attire l'enquête.", "ru": "Заметная тайна притягивает расспросы." } },
+          { "id": "c", "text": { "fr": "D'être franc pour gagner la sympathie.", "ru": "Быть откровенным, чтобы расположить к себе." }, "weights": { "DIS": -2 },
+            "feedback": { "fr": "Le livre y voit une illusion.", "ru": "Книга считает это иллюзией." } }
+        ]
+      },
+      {
+        "id": "r03-3", "type": "rank", "context": "equipe",
+        "prompt": { "fr": "Classe ces écrans de fumée, du plus discret au plus voyant.", "ru": "Расставь эти дымовые завесы от самой незаметной к самой заметной." },
+        "weights": { "STR": 2 },
+        "idealOrder": ["a", "b", "c"],
+        "options": [
+          { "id": "a", "text": { "fr": "Un visage neutre et une routine habituelle.", "ru": "Спокойное лицо и обычный распорядок." }, "feedback": { "fr": "Gris et parfait.", "ru": "Серо и безупречно." } },
+          { "id": "b", "text": { "fr": "Un geste noble et visible.", "ru": "Заметный благородный жест." }, "feedback": { "fr": "Efficace, mais il attire le regard.", "ru": "Действенно, но привлекает взгляд." } },
+          { "id": "c", "text": { "fr": "Un grand mystère affiché.", "ru": "Показная большая тайна." }, "feedback": { "fr": "Le plus voyant de tous.", "ru": "Самое заметное из всего." } }
+        ]
+      }
+    ]
+  },
+  "dilemma": {
+    "situation": {
+      "fr": "Tu prépares en secret une demande de mutation dans une autre école pour l'an prochain. Ton chef de section, qui doit organiser les responsabilités de l'année à venir, te demande droit dans les yeux si tu comptes rester.",
+      "ru": "Ты тайно готовишь рапорт о переводе в другое училище на следующий год. Командир взвода, которому нужно распределить обязанности на будущий год, прямо спрашивает, собираешься ли ты остаться."
+    },
+    "question": {
+      "fr": "Garder ton intention cachée, ou la révéler à ton chef ?",
+      "ru": "Скрыть своё намерение или открыть его командиру?"
+    },
+    "guidance": {
+      "fr": "Le livre dirige la dissimulation contre des rivaux. Envers la chaîne de commandement, elle change de nature : ton chef doit pouvoir planifier, et un mensonge découvert ruinerait ta crédibilité, ce que l'« a contrario » rappelle lui-même. La voie de l'officier : dire vrai, mais pas tout. « J'ai une demande en cours, je vous tiendrai informé dès que j'aurai une réponse. » Tu en dis moins, sans tromper.",
+      "ru": "Книга направляет скрытность против соперников. По отношению к цепочке командования она меняет смысл: командир должен планировать, а раскрытая ложь погубит доверие к тебе — об этом напоминает и «обратная сторона» закона. Путь офицера — говорить правду, но не всю: «У меня есть рапорт на рассмотрении, как только будет ответ, доложу». Ты говоришь меньше, но не обманываешь."
+    }
+  },
+  "glossary": [
+    { "fr": "dissimuler ses intentions", "ru": "скрывать свои намерения", "en": "to conceal one's intentions" },
+    { "fr": "un leurre, un appât", "ru": "приманка", "en": "a decoy, a bait" },
+    { "fr": "un écran de fumée", "ru": "дымовая завеса", "en": "a smoke screen" },
+    { "fr": "une fausse piste", "ru": "ложный след", "en": "a red herring" },
+    { "fr": "la fausse sincérité", "ru": "показная искренность", "en": "false sincerity" },
+    { "fr": "un visage impassible", "ru": "непроницаемое лицо", "en": "a poker face" },
+    { "fr": "une diversion", "ru": "отвлекающий манёвр", "en": "a diversion" },
+    { "fr": "percer à jour", "ru": "раскусить", "en": "to see through" },
+    { "fr": "demande de mutation", "ru": "рапорт о переводе", "en": "transfer request" }
+  ]
+}
