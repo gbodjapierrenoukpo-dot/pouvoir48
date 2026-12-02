@@ -2,6 +2,10 @@
 
 Entraînement progressif et bilingue (FR/RU) aux 48 lois du pouvoir de Robert Greene. C'est une PWA hors ligne, sans serveur ni dépendance.
 
+## En ligne
+
+https://gbodjapierrenoukpo-dot.github.io/pouvoir48/ : à installer sur le téléphone (voir `docs/installer-sur-telephone.md`).
+
 ## Lancer
 
 ```

@@ -1,4 +1,19 @@
-# Installer Pouvoir 48 sur un téléphone Android (câble USB, sans rien publier)
+# Installer Pouvoir 48 sur un téléphone
+
+## Méthode simple : depuis l'adresse en ligne (Android et iPhone)
+
+L'application est publiée sur GitHub Pages : **https://gbodjapierrenoukpo-dot.github.io/pouvoir48/**
+
+- **Android (Chrome)** : ouvre l'adresse, attends une dizaine de secondes, puis menu **⋮** → **Installer l'application**.
+- **iPhone (Safari)** : ouvre l'adresse, attends une dizaine de secondes, puis bouton **Partager** → **Sur l'écran d'accueil**.
+
+Vérifie ensuite en mode avion que l'appli s'ouvre et qu'une loi s'affiche. Ta progression reste sur le téléphone : rien n'est envoyé en ligne.
+
+Pour publier une mise à jour : incrémenter `VERSION` dans `sw.js`, puis `git commit` et `git push`. Les téléphones la récupèrent à l'ouverture suivante avec du réseau.
+
+---
+
+## Méthode locale : câble USB (Android, sans passer par Internet)
 
 Le téléphone accède au serveur du PC par le câble USB, comme s'il tournait sur le téléphone lui-même (`localhost`). Chrome accepte alors d'installer l'application. Une fois installée, elle fonctionne **hors ligne, sans le PC**.
 
